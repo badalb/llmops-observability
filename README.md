@@ -1,0 +1,67 @@
+# LLMOps observability
+
+A Python reference for experienced engineers and architects exploring how to observe and evaluate generative AI systems. Each planned exercise stands alone and pairs architecture and implementation with tests and interview questions.
+
+**Phase 0** provides configuration, offline tests and documentation outlines. **Phase 1 is complete.** The [LLM tracing exercise](concepts/01_llm_tracing/README.md) runs locally with simulated data and no model calls.
+
+## Learning objectives
+
+Learn to diagnose individual requests, relate latency and usage to cost, and evaluate the quality impact of model and prompt changes. Use those signals to design production monitoring.
+
+## Technology stack
+
+Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for future live calls, python-dotenv for local configuration and pytest for testing.
+
+## Project structure
+
+- `concepts/` contains one runnable exercise and nine outlines.
+- `common/config.py` reads shared settings. `common/telemetry.py` creates isolated tracing providers.
+- `tests/` contains offline configuration and tracing tests.
+- `docs/` contains the [interview guide](docs/interview_guide.md), [learning summary](docs/learning_summary.md) and future architecture and production notes.
+- `requirements.txt` lists dependencies. `pyproject.toml` defines project metadata and pytest settings.
+
+## Learning roadmap
+
+1. [LLM tracing](concepts/01_llm_tracing/README.md) — **Completed** — Follow a simulated RAG request across nested spans.
+2. [Token monitoring](concepts/02_token_monitoring/README.md) — Separate input and output token usage.
+3. [Cost monitoring](concepts/03_cost_monitoring/README.md) — Estimate request costs from usage and model rates.
+4. [Latency monitoring](concepts/04_latency_monitoring/README.md) — Compare time to first token with total latency.
+5. [Prompt versioning](concepts/05_prompt_versioning/README.md) — Link each response to a reproducible prompt revision.
+6. [Model benchmarking](concepts/06_model_benchmarking/README.md) — Compare models on a fixed workload.
+7. [Continuous evaluation](concepts/07_continuous_evaluation/README.md) — Score recurring samples against a rubric.
+8. [Quality regression](concepts/08_quality_regression/README.md) — Detect changes against a quality baseline.
+9. [Agent observability](concepts/09_agent_observability/README.md) — Trace tool calls, retries and agent decisions.
+10. [Production monitoring](concepts/10_production_monitoring/README.md) — Choose service indicators and actionable alerts.
+
+## Installation
+
+From the repository root on macOS or Linux, run
+
+```sh
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+## Run Phase 1
+
+Both scenarios always run in mock mode, regardless of environment settings.
+
+```sh
+python -m concepts.01_llm_tracing.demo --scenario success
+python -m concepts.01_llm_tracing.demo --scenario failure
+```
+
+## Tests
+
+```sh
+python -m pytest -q
+```
+
+After installation the tests run offline without credentials or external services. They use isolated configuration files.
+
+## Mock and live execution
+
+Call `common.config.load_settings()` to read settings. Environment variables override the root `.env` file. With no configuration, `LLM_EXECUTION_MODE=mock` ignores credentials and `OPENAI_MODEL` defaults to `gpt-4o-mini`.
+
+To customize settings, copy `.env.example` to `.env` if you have no local file. Setting `LLM_EXECUTION_MODE=live` requires a nonempty `OPENAI_API_KEY`. Phase 0 only validates configuration. Future live exercises may incur charges. Keep secrets out of version control and never log credentials or serialize settings into telemetry.

@@ -1,0 +1,158 @@
+{
+  "success": {
+    "simulation": "All token counts and timings are simulated",
+    "spans": [
+      {
+        "trace_id": "7a193fa68f0818862512fd79acb8d410",
+        "name": "document_retrieval",
+        "span_id": "09bd54fddddd189e",
+        "parent_span_id": "567b14763ab6b80f",
+        "duration_ms": 12.615,
+        "status": "UNSET",
+        "attributes": {
+          "rag.retrieval.strategy": "mock_ranked",
+          "rag.retrieval.top_k": 2,
+          "rag.retrieval.document_count": 2
+        },
+        "events": []
+      },
+      {
+        "trace_id": "7a193fa68f0818862512fd79acb8d410",
+        "name": "context_building",
+        "span_id": "513fee452751146a",
+        "parent_span_id": "567b14763ab6b80f",
+        "duration_ms": 6.316,
+        "status": "UNSET",
+        "attributes": {
+          "rag.context.characters": 39,
+          "rag.context.estimated_tokens": 10
+        },
+        "events": []
+      },
+      {
+        "trace_id": "7a193fa68f0818862512fd79acb8d410",
+        "name": "llm_generation",
+        "span_id": "65ad20bb35ae5236",
+        "parent_span_id": "567b14763ab6b80f",
+        "duration_ms": 31.619,
+        "status": "UNSET",
+        "attributes": {
+          "gen_ai.request.model": "mock-rag-v1",
+          "gen_ai.usage.input_tokens": 22,
+          "rag.execution.mode": "mock",
+          "gen_ai.usage.output_tokens": 8
+        },
+        "events": []
+      },
+      {
+        "trace_id": "7a193fa68f0818862512fd79acb8d410",
+        "name": "response_validation",
+        "span_id": "2b7db219e6650a53",
+        "parent_span_id": "567b14763ab6b80f",
+        "duration_ms": 6.345,
+        "status": "UNSET",
+        "attributes": {
+          "rag.validation.status": "passed",
+          "rag.validation.citation_count": 2
+        },
+        "events": []
+      },
+      {
+        "trace_id": "7a193fa68f0818862512fd79acb8d410",
+        "name": "rag_request",
+        "span_id": "567b14763ab6b80f",
+        "parent_span_id": null,
+        "duration_ms": 57.475,
+        "status": "UNSET",
+        "attributes": {
+          "rag.request.id": "309101d2-429d-4b69-815c-f56add397113",
+          "rag.execution.mode": "mock",
+          "rag.request.status": "success"
+        },
+        "events": []
+      }
+    ],
+    "summary": {
+      "outcome": "success",
+      "total_ms": 57.475,
+      "components_ms": {
+        "document_retrieval": 12.615,
+        "context_building": 6.316,
+        "llm_generation": 31.619,
+        "response_validation": 6.345
+      }
+    }
+  },
+  "failure": {
+    "simulation": "All token counts and timings are simulated",
+    "spans": [
+      {
+        "trace_id": "80d5c52a311902ed4103b893653fa034",
+        "name": "document_retrieval",
+        "span_id": "a9ea666419d55bb5",
+        "parent_span_id": "3ba08d73db890f26",
+        "duration_ms": 12.572,
+        "status": "UNSET",
+        "attributes": {
+          "rag.retrieval.strategy": "mock_ranked",
+          "rag.retrieval.top_k": 2,
+          "rag.retrieval.document_count": 2
+        },
+        "events": []
+      },
+      {
+        "trace_id": "80d5c52a311902ed4103b893653fa034",
+        "name": "context_building",
+        "span_id": "4aff0697f131f323",
+        "parent_span_id": "3ba08d73db890f26",
+        "duration_ms": 6.31,
+        "status": "UNSET",
+        "attributes": {
+          "rag.context.characters": 39,
+          "rag.context.estimated_tokens": 10
+        },
+        "events": []
+      },
+      {
+        "trace_id": "80d5c52a311902ed4103b893653fa034",
+        "name": "llm_generation",
+        "span_id": "e0d812b38fd4deb6",
+        "parent_span_id": "3ba08d73db890f26",
+        "duration_ms": 35.843,
+        "status": "ERROR",
+        "attributes": {
+          "gen_ai.request.model": "mock-rag-v1",
+          "gen_ai.usage.input_tokens": 22,
+          "gen_ai.usage.output_tokens": 0,
+          "rag.execution.mode": "mock"
+        },
+        "events": [
+          "exception"
+        ]
+      },
+      {
+        "trace_id": "80d5c52a311902ed4103b893653fa034",
+        "name": "rag_request",
+        "span_id": "3ba08d73db890f26",
+        "parent_span_id": null,
+        "duration_ms": 55.065,
+        "status": "ERROR",
+        "attributes": {
+          "rag.request.id": "897f82ce-0c18-406a-9008-33b632b4b947",
+          "rag.execution.mode": "mock",
+          "rag.request.status": "failed"
+        },
+        "events": []
+      }
+    ],
+    "summary": {
+      "outcome": "failed",
+      "total_ms": 55.065,
+      "components_ms": {
+        "document_retrieval": 12.572,
+        "context_building": 6.31,
+        "llm_generation": 35.843
+      }
+    }
+  }
+}
