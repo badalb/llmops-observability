@@ -14,9 +14,9 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for futu
 
 ## Project structure
 
-- `concepts/` contains two runnable exercises and eight outlines.
+- `concepts/` contains three runnable exercises and seven outlines.
 - `common/config.py` reads shared settings. `common/telemetry.py` creates isolated tracing providers.
-- `tests/` contains offline configuration, tracing and token monitoring tests.
+- `tests/` contains offline configuration, tracing, token and cost monitoring tests.
 - `docs/` contains the [interview guide](docs/interview_guide.md), [learning summary](docs/learning_summary.md) and future architecture and production notes.
 - `requirements.txt` lists dependencies. `pyproject.toml` defines project metadata and pytest settings.
 
@@ -24,7 +24,7 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for futu
 
 1. [LLM tracing](concepts/01_llm_tracing/README.md) — **Completed** — Follow a simulated RAG request across nested spans.
 2. [Token monitoring](concepts/02_token_monitoring/README.md) — **Completed** — Aggregate simulated usage across requests, models and tenants.
-3. [Cost monitoring](concepts/03_cost_monitoring/README.md) — Estimate request costs from usage and model rates.
+3. [Cost monitoring](concepts/03_cost_monitoring/README.md) — **Completed** — Price usage by execution date and monitor tenant budgets.
 4. [Latency monitoring](concepts/04_latency_monitoring/README.md) — Compare time to first token with total latency.
 5. [Prompt versioning](concepts/05_prompt_versioning/README.md) — Link each response to a reproducible prompt revision.
 6. [Model benchmarking](concepts/06_model_benchmarking/README.md) — Compare models on a fixed workload.
@@ -58,6 +58,14 @@ The [token monitoring demo](concepts/02_token_monitoring/README.md) uses simulat
 
 ```sh
 python -m concepts.02_token_monitoring.demo
+```
+
+## Run Phase 3
+
+The [cost monitoring demo](concepts/03_cost_monitoring/README.md) uses fictional rates and simulated usage. Add `--json` for the complete ledger and grouped reports.
+
+```sh
+python -m concepts.03_cost_monitoring.demo
 ```
 
 ## Tests

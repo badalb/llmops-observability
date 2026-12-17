@@ -1,0 +1,511 @@
+{
+  "notice": "Simulated usage and illustrative USD pricing. No live calls or invoices.",
+  "records": [
+    {
+      "event": {
+        "request_id": "r1",
+        "tenant_id": "alpha",
+        "model": "mock-small",
+        "operation": "rewrite",
+        "attempt_id": "a1",
+        "usage": {
+          "usage_source": "provider_reported",
+          "input_tokens": 100,
+          "output_tokens": 20,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": null,
+          "total_tokens": 120
+        },
+        "execution_mode": "mock",
+        "trace_id": "72a0ff8a8b54a4783bc6661f3abe116b",
+        "event_id": "event-a1",
+        "timestamp": "2025-01-31T00:00:00+00:00"
+      },
+      "provider": "mock",
+      "pricing_version": "small-v1",
+      "currency": "USD",
+      "status": "calculated",
+      "input_cost": "0.0001",
+      "cached_input_cost": "0.00",
+      "output_cost": "0.00006",
+      "total_cost": "0.00016",
+      "cache_savings": "0.00"
+    },
+    {
+      "event": {
+        "request_id": "r1",
+        "tenant_id": "alpha",
+        "model": "mock-large",
+        "operation": "answer",
+        "attempt_id": "a2",
+        "usage": {
+          "usage_source": "provider_reported",
+          "input_tokens": 1000,
+          "output_tokens": 100,
+          "cached_input_tokens": 400,
+          "reasoning_tokens": 30,
+          "total_tokens": 1100
+        },
+        "execution_mode": "mock",
+        "trace_id": "72a0ff8a8b54a4783bc6661f3abe116b",
+        "event_id": "event-a2",
+        "timestamp": "2025-01-31T00:00:00+00:00"
+      },
+      "provider": "mock",
+      "pricing_version": "large-v1",
+      "currency": "USD",
+      "status": "calculated",
+      "input_cost": "0.006",
+      "cached_input_cost": "0.0008",
+      "output_cost": "0.003",
+      "total_cost": "0.0098",
+      "cache_savings": "0.0032"
+    },
+    {
+      "event": {
+        "request_id": "r2",
+        "tenant_id": "beta",
+        "model": "mock-small",
+        "operation": "extract",
+        "attempt_id": "a3",
+        "usage": {
+          "usage_source": "provider_reported",
+          "input_tokens": 100,
+          "output_tokens": 20,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": null,
+          "total_tokens": 120
+        },
+        "execution_mode": "mock",
+        "trace_id": "53c788e70178d511b1f5b6f6fd2a043b",
+        "event_id": "event-a3",
+        "timestamp": "2025-02-01T00:00:00+00:00"
+      },
+      "provider": "mock",
+      "pricing_version": "small-v2",
+      "currency": "USD",
+      "status": "calculated",
+      "input_cost": "0.0002",
+      "cached_input_cost": "0.00",
+      "output_cost": "0.00012",
+      "total_cost": "0.00032",
+      "cache_savings": "0.00"
+    },
+    {
+      "event": {
+        "request_id": "r2",
+        "tenant_id": "beta",
+        "model": "mock-small",
+        "operation": "extract",
+        "attempt_id": "a4",
+        "usage": {
+          "usage_source": "provider_reported",
+          "input_tokens": 100,
+          "output_tokens": 20,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": null,
+          "total_tokens": 120
+        },
+        "execution_mode": "mock",
+        "trace_id": "53c788e70178d511b1f5b6f6fd2a043b",
+        "event_id": "event-a4",
+        "timestamp": "2025-02-01T00:00:00+00:00"
+      },
+      "provider": "mock",
+      "pricing_version": "small-v2",
+      "currency": "USD",
+      "status": "calculated",
+      "input_cost": "0.0002",
+      "cached_input_cost": "0.00",
+      "output_cost": "0.00012",
+      "total_cost": "0.00032",
+      "cache_savings": "0.00"
+    },
+    {
+      "event": {
+        "request_id": "r2",
+        "tenant_id": "beta",
+        "model": "mock-medium",
+        "operation": "summarize",
+        "attempt_id": "a5",
+        "usage": {
+          "usage_source": "estimated",
+          "input_tokens": 500,
+          "output_tokens": 50,
+          "cached_input_tokens": null,
+          "reasoning_tokens": null,
+          "total_tokens": 550
+        },
+        "execution_mode": "mock",
+        "trace_id": "53c788e70178d511b1f5b6f6fd2a043b",
+        "event_id": "event-a5",
+        "timestamp": "2025-02-01T00:00:00+00:00"
+      },
+      "provider": "mock",
+      "pricing_version": "medium-v1",
+      "currency": "USD",
+      "status": "estimated",
+      "input_cost": "0.002",
+      "cached_input_cost": "0",
+      "output_cost": "0.0006",
+      "total_cost": "0.0026",
+      "cache_savings": "0"
+    },
+    {
+      "event": {
+        "request_id": "r3",
+        "tenant_id": "alpha",
+        "model": "mock-large",
+        "operation": "stream",
+        "attempt_id": "a6",
+        "usage": {
+          "usage_source": "unknown",
+          "input_tokens": null,
+          "output_tokens": null,
+          "cached_input_tokens": null,
+          "reasoning_tokens": null,
+          "total_tokens": null
+        },
+        "execution_mode": "mock",
+        "trace_id": "16b9b17b54b6e8868c218d6618b1d64c",
+        "event_id": "event-a6",
+        "timestamp": "2025-02-02T00:00:00+00:00"
+      },
+      "provider": "mock",
+      "pricing_version": "large-v1",
+      "currency": "USD",
+      "status": "unknown",
+      "input_cost": null,
+      "cached_input_cost": null,
+      "output_cost": null,
+      "total_cost": null,
+      "cache_savings": null
+    },
+    {
+      "event": {
+        "request_id": "r3",
+        "tenant_id": "alpha",
+        "model": "mock-new",
+        "operation": "classify",
+        "attempt_id": "a7",
+        "usage": {
+          "usage_source": "provider_reported",
+          "input_tokens": 80,
+          "output_tokens": 10,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": null,
+          "total_tokens": 90
+        },
+        "execution_mode": "mock",
+        "trace_id": "16b9b17b54b6e8868c218d6618b1d64c",
+        "event_id": "event-a7",
+        "timestamp": "2025-02-02T00:00:00+00:00"
+      },
+      "provider": "mock",
+      "pricing_version": null,
+      "currency": null,
+      "status": "unpriced",
+      "input_cost": null,
+      "cached_input_cost": null,
+      "output_cost": null,
+      "total_cost": null,
+      "cache_savings": null
+    }
+  ],
+  "overall": {
+    "amounts": {
+      "USD": {
+        "calculated": "0.01060",
+        "estimated": "0.0026",
+        "known_total": "0.01320",
+        "average": "0.00264",
+        "input_including_cached": "0.0093",
+        "output": "0.00390",
+        "cache_savings": "0.0032"
+      }
+    },
+    "unknown": 1,
+    "unpriced": 1
+  },
+  "duplicate_deliveries": 1,
+  "by_request_id": {
+    "r1": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.00996",
+          "estimated": "0",
+          "known_total": "0.00996",
+          "average": "0.00498",
+          "input_including_cached": "0.0069",
+          "output": "0.00306",
+          "cache_savings": "0.0032"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "r2": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.00064",
+          "estimated": "0.0026",
+          "known_total": "0.00324",
+          "average": "0.00108",
+          "input_including_cached": "0.0024",
+          "output": "0.00084",
+          "cache_savings": "0.00"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "r3": {
+      "amounts": {},
+      "unknown": 1,
+      "unpriced": 1
+    }
+  },
+  "by_tenant_id": {
+    "alpha": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.00996",
+          "estimated": "0",
+          "known_total": "0.00996",
+          "average": "0.00498",
+          "input_including_cached": "0.0069",
+          "output": "0.00306",
+          "cache_savings": "0.0032"
+        }
+      },
+      "unknown": 1,
+      "unpriced": 1
+    },
+    "beta": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.00064",
+          "estimated": "0.0026",
+          "known_total": "0.00324",
+          "average": "0.00108",
+          "input_including_cached": "0.0024",
+          "output": "0.00084",
+          "cache_savings": "0.00"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    }
+  },
+  "by_model": {
+    "mock-small": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.00080",
+          "estimated": "0",
+          "known_total": "0.00080",
+          "average": "0.0002666666666666666666666666667",
+          "input_including_cached": "0.0005",
+          "output": "0.00030",
+          "cache_savings": "0.00"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "mock-large": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.0098",
+          "estimated": "0",
+          "known_total": "0.0098",
+          "average": "0.0098",
+          "input_including_cached": "0.0068",
+          "output": "0.003",
+          "cache_savings": "0.0032"
+        }
+      },
+      "unknown": 1,
+      "unpriced": 0
+    },
+    "mock-medium": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.0000",
+          "estimated": "0.0026",
+          "known_total": "0.0026",
+          "average": "0.0026",
+          "input_including_cached": "0.002",
+          "output": "0.0006",
+          "cache_savings": "0"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "mock-new": {
+      "amounts": {},
+      "unknown": 0,
+      "unpriced": 1
+    }
+  },
+  "by_operation": {
+    "rewrite": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.00016",
+          "estimated": "0",
+          "known_total": "0.00016",
+          "average": "0.00016",
+          "input_including_cached": "0.0001",
+          "output": "0.00006",
+          "cache_savings": "0.00"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "answer": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.0098",
+          "estimated": "0",
+          "known_total": "0.0098",
+          "average": "0.0098",
+          "input_including_cached": "0.0068",
+          "output": "0.003",
+          "cache_savings": "0.0032"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "extract": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.00064",
+          "estimated": "0",
+          "known_total": "0.00064",
+          "average": "0.00032",
+          "input_including_cached": "0.0004",
+          "output": "0.00024",
+          "cache_savings": "0.00"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "summarize": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.0000",
+          "estimated": "0.0026",
+          "known_total": "0.0026",
+          "average": "0.0026",
+          "input_including_cached": "0.002",
+          "output": "0.0006",
+          "cache_savings": "0"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "stream": {
+      "amounts": {},
+      "unknown": 1,
+      "unpriced": 0
+    },
+    "classify": {
+      "amounts": {},
+      "unknown": 0,
+      "unpriced": 1
+    }
+  },
+  "by_pricing_version": {
+    "small-v1": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.00016",
+          "estimated": "0",
+          "known_total": "0.00016",
+          "average": "0.00016",
+          "input_including_cached": "0.0001",
+          "output": "0.00006",
+          "cache_savings": "0.00"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "large-v1": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.0098",
+          "estimated": "0",
+          "known_total": "0.0098",
+          "average": "0.0098",
+          "input_including_cached": "0.0068",
+          "output": "0.003",
+          "cache_savings": "0.0032"
+        }
+      },
+      "unknown": 1,
+      "unpriced": 0
+    },
+    "small-v2": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.00064",
+          "estimated": "0",
+          "known_total": "0.00064",
+          "average": "0.00032",
+          "input_including_cached": "0.0004",
+          "output": "0.00024",
+          "cache_savings": "0.00"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "medium-v1": {
+      "amounts": {
+        "USD": {
+          "calculated": "0.0000",
+          "estimated": "0.0026",
+          "known_total": "0.0026",
+          "average": "0.0026",
+          "input_including_cached": "0.002",
+          "output": "0.0006",
+          "cache_savings": "0"
+        }
+      },
+      "unknown": 0,
+      "unpriced": 0
+    },
+    "unresolved": {
+      "amounts": {},
+      "unknown": 0,
+      "unpriced": 1
+    }
+  },
+  "budgets": {
+    "alpha": {
+      "currency": "USD",
+      "limit": "0.012",
+      "incomplete": true,
+      "calculated_percent": "83.00",
+      "estimated_percent": "0",
+      "status": "warning",
+      "including_estimates": "warning"
+    },
+    "beta": {
+      "currency": "USD",
+      "limit": "0.0005",
+      "incomplete": false,
+      "calculated_percent": "128.0",
+      "estimated_percent": "520",
+      "status": "reached_or_exceeded",
+      "including_estimates": "reached_or_exceeded"
+    }
+  }
+}

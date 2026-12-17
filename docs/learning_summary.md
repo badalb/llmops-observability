@@ -11,3 +11,7 @@ The same instrumentation supports console inspection and isolated in-memory test
 ## Phase 2 — Token monitoring
 
 The [token exercise](../concepts/02_token_monitoring/README.md) counts six executions from seven deliveries. Five known calls total 630 tokens, including 120 estimated tokens. One interrupted call has unknown usage. Use attempt identity for retries, event identity for replay and the count of known calls for the average. Keep detailed tenant aggregation separate from low-cardinality metrics.
+
+## Phase 3 — Cost monitoring
+
+The [cost exercise](../concepts/03_cost_monitoring/README.md) prices immutable Phase 2 events using execution-time rates. Five priced attempts contribute USD 0.01060 calculated and USD 0.00260 estimated. Two unresolved attempts leave alpha's budget incomplete. Separate monetary amounts by currency and track the quality of the underlying usage evidence.

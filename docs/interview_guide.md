@@ -9,3 +9,7 @@ For a design interview, sketch the request tree and explain how context crosses 
 ## Phase 2 — Token monitoring
 
 [Practice ten token monitoring questions](../concepts/02_token_monitoring/interview_questions.md). Explain why replaying a delivery leaves a subtotal unchanged while executing a retry increases it. Then design for a missing stream trailer and a consumer crash after a database commit.
+
+## Phase 3 — Cost monitoring
+
+[Practice ten cost monitoring questions](../concepts/03_cost_monitoring/interview_questions.md). Walk through a cached request, replay a late event across a price change and explain how to reconcile a sampled dashboard with a durable ledger and provider invoice.
