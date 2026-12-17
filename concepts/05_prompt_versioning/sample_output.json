@@ -1,0 +1,102 @@
+{
+  "scenario": "Offline lifecycle simulation. No inference or quality evaluation.",
+  "versions": {
+    "1.0": "0bc4660f308dc1bfc95aa80d9141050156807147ab8f9567e6b9024c7c902c2a",
+    "1.1": "6950344b0f93241b58c7f8cedd72e977591b2b381082857bedc607f8daa57b6a",
+    "1.2": "4313d138ed5a31bb1112867acbe8324a40a790df08a1de0baad2d490505c5334"
+  },
+  "render": {
+    "version": "1.1",
+    "system_characters": 73,
+    "user_characters": 170
+  },
+  "rejections": {
+    "missing": "Missing or unexpected variables",
+    "conflict": "Conflicting prompt version"
+  },
+  "canary_before_promotion": {
+    "0%": {
+      "stable": 1000,
+      "canary": 0
+    },
+    "10%": {
+      "stable": 907,
+      "canary": 93
+    },
+    "50%": {
+      "stable": 503,
+      "canary": 497
+    },
+    "100%": {
+      "stable": 0,
+      "canary": 1000
+    }
+  },
+  "deployments": [
+    {
+      "name": "incident_rca",
+      "environment": "development",
+      "previous_version": null,
+      "new_version": "1.2",
+      "timestamp": "2025-01-04T00:00:00+00:00",
+      "reason": "Explore checklist"
+    },
+    {
+      "name": "incident_rca",
+      "environment": "production",
+      "previous_version": null,
+      "new_version": "1.0",
+      "timestamp": "2025-01-04T00:01:00+00:00",
+      "reason": "Initial release"
+    },
+    {
+      "name": "incident_rca",
+      "environment": "staging",
+      "previous_version": null,
+      "new_version": "1.1",
+      "timestamp": "2025-01-04T00:02:00+00:00",
+      "reason": "Stage evidence-linked template"
+    },
+    {
+      "name": "incident_rca",
+      "environment": "production",
+      "previous_version": "1.0",
+      "new_version": "1.1",
+      "timestamp": "2025-01-04T00:03:00+00:00",
+      "reason": "Demonstrate explicit promotion"
+    },
+    {
+      "name": "incident_rca",
+      "environment": "production",
+      "previous_version": "1.1",
+      "new_version": "1.0",
+      "timestamp": "2025-01-04T00:04:00+00:00",
+      "reason": "Practice restoring previous release"
+    }
+  ],
+  "final_aliases": {
+    "development": "1.2",
+    "staging": "1.1",
+    "production": "1.0"
+  },
+  "span_attributes": [
+    {
+      "gen_ai.prompt.name": "incident_rca",
+      "gen_ai.request.model": "mock-rca",
+      "app.prompt.version": "1.0",
+      "app.prompt.sha256": "0bc4660f308dc1bfc95aa80d9141050156807147ab8f9567e6b9024c7c902c2a",
+      "app.prompt.variant": "stable",
+      "app.execution.mode": "mock",
+      "deployment.environment.name": "production"
+    },
+    {
+      "gen_ai.prompt.name": "incident_rca",
+      "gen_ai.request.model": "mock-rca",
+      "app.prompt.version": "1.1",
+      "app.prompt.sha256": "6950344b0f93241b58c7f8cedd72e977591b2b381082857bedc607f8daa57b6a",
+      "app.prompt.variant": "canary",
+      "app.execution.mode": "mock",
+      "deployment.environment.name": "production"
+    }
+  ]
+}

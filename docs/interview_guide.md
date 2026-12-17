@@ -17,3 +17,7 @@ For a design interview, sketch the request tree and explain how context crosses 
 ## Phase 4 — Latency monitoring
 
 [Practice ten latency questions](../concepts/04_latency_monitoring/interview_questions.md). Explain why an early metadata chunk can coexist with slow visible content. Then reconstruct the critical path and design a fleet latency SLO using histogram buckets.
+
+## Phase 5 — Prompt versioning
+
+[Practice ten lifecycle questions](../concepts/05_prompt_versioning/interview_questions.md). Explain why an immutable artifact can have a mutable production alias. Walk through a concurrent promotion, stale canary routing and the trace evidence needed to verify rollback.

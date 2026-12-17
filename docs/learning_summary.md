@@ -19,3 +19,7 @@ The [cost exercise](../concepts/03_cost_monitoring/README.md) prices immutable P
 ## Phase 4 — Latency monitoring
 
 The [latency exercise](../concepts/04_latency_monitoring/README.md) separates a measured local mock trace from synthetic timelines. Overlap saves 15 ms and a timeout plus backoff adds 50 ms. The synthetic workload has a 105 ms median and 285 ms P99. Preserve missing stream measurements and merge histogram counts across instances before estimating percentiles.
+
+## Phase 5 — Prompt versioning
+
+The [lifecycle exercise](../concepts/05_prompt_versioning/README.md) registers three immutable RCA revisions. A deterministic 10% canary selects 93 of 1,000 fictional sessions. Production moves from 1.0 to 1.1 and back to 1.0. The resolved digest links execution metadata to a specific template and generation contract without retaining evidence. Routing counts provide no quality assessment.

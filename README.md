@@ -14,9 +14,9 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for futu
 
 ## Project structure
 
-- `concepts/` contains four runnable exercises and six outlines.
+- `concepts/` contains five runnable exercises and five outlines.
 - `common/config.py` reads shared settings. `common/telemetry.py` creates isolated tracing providers.
-- `tests/` contains offline configuration, tracing, token, cost and latency monitoring tests.
+- `tests/` contains offline configuration, tracing, token, cost, latency and prompt lifecycle tests.
 - `docs/` contains the [interview guide](docs/interview_guide.md), [learning summary](docs/learning_summary.md) and future architecture and production notes.
 - `requirements.txt` lists dependencies. `pyproject.toml` defines project metadata and pytest settings.
 
@@ -26,7 +26,7 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for futu
 2. [Token monitoring](concepts/02_token_monitoring/README.md) — **Completed** — Aggregate simulated usage across requests, models and tenants.
 3. [Cost monitoring](concepts/03_cost_monitoring/README.md) — **Completed** — Price usage by execution date and monitor tenant budgets.
 4. [Latency monitoring](concepts/04_latency_monitoring/README.md) — **Completed** — Measure request latency, streaming progress, tail percentiles and budget overruns.
-5. [Prompt versioning](concepts/05_prompt_versioning/README.md) — Link each response to a reproducible prompt revision.
+5. [Prompt versioning](concepts/05_prompt_versioning/README.md) — **Completed** — Register immutable revisions, route a canary and roll back production.
 6. [Model benchmarking](concepts/06_model_benchmarking/README.md) — Compare models on a fixed workload.
 7. [Continuous evaluation](concepts/07_continuous_evaluation/README.md) — Score recurring samples against a rubric.
 8. [Quality regression](concepts/08_quality_regression/README.md) — Detect changes against a quality baseline.
@@ -74,6 +74,14 @@ The [latency demo](concepts/04_latency_monitoring/README.md) separates a measure
 
 ```sh
 python -m concepts.04_latency_monitoring.demo
+```
+
+## Run Phase 5
+
+The [prompt lifecycle demo](concepts/05_prompt_versioning/README.md) renders fictional incident inputs locally and reports deployment history, canary allocations and safe span metadata.
+
+```sh
+python -m concepts.05_prompt_versioning.demo
 ```
 
 ## Tests

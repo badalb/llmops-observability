@@ -1,0 +1,18 @@
+{
+  "name": "incident_rca",
+  "version": "1.1",
+  "description": "Evidence-linked analysis",
+  "system_template": "Separate observations from hypotheses. Cite evidence for each hypothesis.",
+  "user_template": "Incident: {incident_summary}\nEvidence: {retrieved_evidence}\nQuestion: {investigation_question}",
+  "required_variables": [
+    "incident_summary",
+    "retrieved_evidence",
+    "investigation_question"
+  ],
+  "model": "mock-rca",
+  "generation": {
+    "temperature": 0.2,
+    "max_output_tokens": 512
+  },
+  "created_at": "2025-01-02T00:00:00Z"
+}
