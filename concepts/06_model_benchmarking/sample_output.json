@@ -1,0 +1,3531 @@
+{
+  "notice": "Fictional models, synthetic latency and usage, illustrative USD rates.",
+  "run_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07",
+  "dataset_version": "v1",
+  "dataset_sha256": "3506456e6f9075a6185c097857517251f040d17715629075ae6f080e26353f43",
+  "config": {
+    "models": [
+      "mock-small",
+      "mock-medium",
+      "mock-large"
+    ],
+    "max_examples": 18,
+    "max_calls": 54,
+    "mode": "mock",
+    "generation": {
+      "temperature": 0.0,
+      "max_output_tokens": 128
+    }
+  },
+  "models": {
+    "mock-small": {
+      "expected": 18,
+      "completed": 16,
+      "failed": 1,
+      "missing": 1,
+      "successful_tasks": 12,
+      "completion_rate": 0.8888888888888888,
+      "success_rate": 0.6666666666666666,
+      "average_score": 0.6666666666666666,
+      "input_tokens": 1971,
+      "output_tokens": 230,
+      "unknown_usage": 0,
+      "unpriced": 0,
+      "known_cost_usd": "0.005322",
+      "cost_complete": true,
+      "average_cost_usd": "0.0002956666666666666666666666667",
+      "cost_per_success_usd": "0.0004435",
+      "average_ms": 118.0,
+      "p50_ms": 116,
+      "p95_ms": 152,
+      "p99_ms": 152
+    },
+    "mock-medium": {
+      "expected": 18,
+      "completed": 17,
+      "failed": 0,
+      "missing": 1,
+      "successful_tasks": 16,
+      "completion_rate": 0.9444444444444444,
+      "success_rate": 0.8888888888888888,
+      "average_score": 0.8888888888888888,
+      "input_tokens": 2151,
+      "output_tokens": 344,
+      "unknown_usage": 0,
+      "unpriced": 0,
+      "known_cost_usd": "0.012732",
+      "cost_complete": true,
+      "average_cost_usd": "0.0007073333333333333333333333333",
+      "cost_per_success_usd": "0.00079575",
+      "average_ms": 198.0,
+      "p50_ms": 196,
+      "p95_ms": 232,
+      "p99_ms": 232
+    },
+    "mock-large": {
+      "expected": 18,
+      "completed": 18,
+      "failed": 0,
+      "missing": 0,
+      "successful_tasks": 18,
+      "completion_rate": 1.0,
+      "success_rate": 1.0,
+      "average_score": 1.0,
+      "input_tokens": 2331,
+      "output_tokens": 468,
+      "unknown_usage": 0,
+      "unpriced": 0,
+      "known_cost_usd": "0.03735",
+      "cost_complete": true,
+      "average_cost_usd": "0.002075",
+      "cost_per_success_usd": "0.002075",
+      "average_ms": 358.0,
+      "p50_ms": 356,
+      "p95_ms": 392,
+      "p99_ms": 392
+    }
+  },
+  "by_category": {
+    "mock-small": {
+      "abstention": {
+        "expected": 3,
+        "completed": 2,
+        "failed": 0,
+        "missing": 1,
+        "successful_tasks": 1,
+        "completion_rate": 0.6666666666666666,
+        "success_rate": 0.3333333333333333,
+        "average_score": 0.3333333333333333,
+        "input_tokens": 336,
+        "output_tokens": 32,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.000864",
+        "cost_complete": true,
+        "average_cost_usd": "0.000288",
+        "cost_per_success_usd": "0.000864",
+        "average_ms": 128.0,
+        "p50_ms": 128,
+        "p95_ms": 152,
+        "p99_ms": 152
+      },
+      "classification": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 321,
+        "output_tokens": 42,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.000894",
+        "cost_complete": true,
+        "average_cost_usd": "0.000298",
+        "cost_per_success_usd": "0.000298",
+        "average_ms": 108.0,
+        "p50_ms": 108,
+        "p95_ms": 132,
+        "p99_ms": 132
+      },
+      "evidence": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 2,
+        "completion_rate": 1.0,
+        "success_rate": 0.6666666666666666,
+        "average_score": 0.6666666666666666,
+        "input_tokens": 333,
+        "output_tokens": 39,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.000900",
+        "cost_complete": true,
+        "average_cost_usd": "0.000300",
+        "cost_per_success_usd": "0.000450",
+        "average_ms": 124.0,
+        "p50_ms": 124,
+        "p95_ms": 148,
+        "p99_ms": 148
+      },
+      "extraction": {
+        "expected": 3,
+        "completed": 2,
+        "failed": 1,
+        "missing": 0,
+        "successful_tasks": 2,
+        "completion_rate": 0.6666666666666666,
+        "success_rate": 0.6666666666666666,
+        "average_score": 0.6666666666666666,
+        "input_tokens": 324,
+        "output_tokens": 33,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.000846",
+        "cost_complete": true,
+        "average_cost_usd": "0.000282",
+        "cost_per_success_usd": "0.000423",
+        "average_ms": 112.0,
+        "p50_ms": 112,
+        "p95_ms": 136,
+        "p99_ms": 136
+      },
+      "reasoning": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 2,
+        "completion_rate": 1.0,
+        "success_rate": 0.6666666666666666,
+        "average_score": 0.6666666666666666,
+        "input_tokens": 327,
+        "output_tokens": 43,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.000912",
+        "cost_complete": true,
+        "average_cost_usd": "0.000304",
+        "cost_per_success_usd": "0.000456",
+        "average_ms": 116.0,
+        "p50_ms": 116,
+        "p95_ms": 140,
+        "p99_ms": 140
+      },
+      "structured": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 2,
+        "completion_rate": 1.0,
+        "success_rate": 0.6666666666666666,
+        "average_score": 0.6666666666666666,
+        "input_tokens": 330,
+        "output_tokens": 41,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.000906",
+        "cost_complete": true,
+        "average_cost_usd": "0.000302",
+        "cost_per_success_usd": "0.000453",
+        "average_ms": 120.0,
+        "p50_ms": 120,
+        "p95_ms": 144,
+        "p99_ms": 144
+      }
+    },
+    "mock-medium": {
+      "abstention": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 366,
+        "output_tokens": 60,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.002184",
+        "cost_complete": true,
+        "average_cost_usd": "0.000728",
+        "cost_per_success_usd": "0.000728",
+        "average_ms": 208.0,
+        "p50_ms": 208,
+        "p95_ms": 232,
+        "p99_ms": 232
+      },
+      "classification": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 351,
+        "output_tokens": 60,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.002124",
+        "cost_complete": true,
+        "average_cost_usd": "0.000708",
+        "cost_per_success_usd": "0.000708",
+        "average_ms": 188.0,
+        "p50_ms": 188,
+        "p95_ms": 212,
+        "p99_ms": 212
+      },
+      "evidence": {
+        "expected": 3,
+        "completed": 2,
+        "failed": 0,
+        "missing": 1,
+        "successful_tasks": 2,
+        "completion_rate": 0.6666666666666666,
+        "success_rate": 0.6666666666666666,
+        "average_score": 0.6666666666666666,
+        "input_tokens": 363,
+        "output_tokens": 41,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.001944",
+        "cost_complete": true,
+        "average_cost_usd": "0.000648",
+        "cost_per_success_usd": "0.000972",
+        "average_ms": 204.0,
+        "p50_ms": 204,
+        "p95_ms": 228,
+        "p99_ms": 228
+      },
+      "extraction": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 354,
+        "output_tokens": 63,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.002172",
+        "cost_complete": true,
+        "average_cost_usd": "0.000724",
+        "cost_per_success_usd": "0.000724",
+        "average_ms": 192.0,
+        "p50_ms": 192,
+        "p95_ms": 216,
+        "p99_ms": 216
+      },
+      "reasoning": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 2,
+        "completion_rate": 1.0,
+        "success_rate": 0.6666666666666666,
+        "average_score": 0.6666666666666666,
+        "input_tokens": 357,
+        "output_tokens": 61,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.002160",
+        "cost_complete": true,
+        "average_cost_usd": "0.000720",
+        "cost_per_success_usd": "0.001080",
+        "average_ms": 196.0,
+        "p50_ms": 196,
+        "p95_ms": 220,
+        "p99_ms": 220
+      },
+      "structured": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 360,
+        "output_tokens": 59,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.002148",
+        "cost_complete": true,
+        "average_cost_usd": "0.000716",
+        "cost_per_success_usd": "0.000716",
+        "average_ms": 200.0,
+        "p50_ms": 200,
+        "p95_ms": 224,
+        "p99_ms": 224
+      }
+    },
+    "mock-large": {
+      "abstention": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 396,
+        "output_tokens": 78,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.00630",
+        "cost_complete": true,
+        "average_cost_usd": "0.00210",
+        "cost_per_success_usd": "0.00210",
+        "average_ms": 368.0,
+        "p50_ms": 368,
+        "p95_ms": 392,
+        "p99_ms": 392
+      },
+      "classification": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 381,
+        "output_tokens": 78,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.00615",
+        "cost_complete": true,
+        "average_cost_usd": "0.00205",
+        "cost_per_success_usd": "0.00205",
+        "average_ms": 348.0,
+        "p50_ms": 348,
+        "p95_ms": 372,
+        "p99_ms": 372
+      },
+      "evidence": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 393,
+        "output_tokens": 75,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.00618",
+        "cost_complete": true,
+        "average_cost_usd": "0.00206",
+        "cost_per_success_usd": "0.00206",
+        "average_ms": 364.0,
+        "p50_ms": 364,
+        "p95_ms": 388,
+        "p99_ms": 388
+      },
+      "extraction": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 384,
+        "output_tokens": 81,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.00627",
+        "cost_complete": true,
+        "average_cost_usd": "0.00209",
+        "cost_per_success_usd": "0.00209",
+        "average_ms": 352.0,
+        "p50_ms": 352,
+        "p95_ms": 376,
+        "p99_ms": 376
+      },
+      "reasoning": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 387,
+        "output_tokens": 79,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.00624",
+        "cost_complete": true,
+        "average_cost_usd": "0.00208",
+        "cost_per_success_usd": "0.00208",
+        "average_ms": 356.0,
+        "p50_ms": 356,
+        "p95_ms": 380,
+        "p99_ms": 380
+      },
+      "structured": {
+        "expected": 3,
+        "completed": 3,
+        "failed": 0,
+        "missing": 0,
+        "successful_tasks": 3,
+        "completion_rate": 1.0,
+        "success_rate": 1.0,
+        "average_score": 1.0,
+        "input_tokens": 390,
+        "output_tokens": 77,
+        "unknown_usage": 0,
+        "unpriced": 0,
+        "known_cost_usd": "0.00621",
+        "cost_complete": true,
+        "average_cost_usd": "0.00207",
+        "cost_per_success_usd": "0.00207",
+        "average_ms": 360.0,
+        "p50_ms": 360,
+        "p95_ms": 384,
+        "p99_ms": 384
+      }
+    }
+  },
+  "constraints": {
+    "min_success": 0.85,
+    "max_p95_ms": 300,
+    "max_average_usd": "0.001",
+    "min_completion": 0.9
+  },
+  "selected": "mock-medium",
+  "strict_p95_1ms_selection": null,
+  "pareto": [
+    "mock-large",
+    "mock-medium",
+    "mock-small"
+  ],
+  "attempts": [
+    {
+      "example_id": "t01",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"label\": \"network\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "classification",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t01",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "classification",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t01/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 101,
+            "output_tokens": 13,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 114
+          },
+          "execution_mode": "mock",
+          "trace_id": "c631445b94f8c7b68f738293a16526d4",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t01/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000202",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000078",
+        "total_cost": "0.000280",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t01",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t01/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 84,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "c631445b94f8c7b68f738293a16526d4",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t02",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"service\": \"Juniper\", \"region\": \"west-2\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "extraction",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t02",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "extraction",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t02/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 102,
+            "output_tokens": 14,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 116
+          },
+          "execution_mode": "mock",
+          "trace_id": "5a278f4032c53ee3a1e0e680e74ff85c",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t02/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000204",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000084",
+        "total_cost": "0.000288",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t02",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t02/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 88,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "5a278f4032c53ee3a1e0e680e74ff85c",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t03",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"conclusion\": \"cpu_busy\", \"evidence\": [\"E2\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "reasoning",
+        "passed": false,
+        "score": 0,
+        "reason": "failed conclusion_and_evidence"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t03",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "reasoning",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t03/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 103,
+            "output_tokens": 15,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 118
+          },
+          "execution_mode": "mock",
+          "trace_id": "00bf263bb576a26785ebd60f0521cbec",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t03/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000206",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.00009",
+        "total_cost": "0.000296",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t03",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t03/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 92,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "00bf263bb576a26785ebd60f0521cbec",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t04",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"service\": \"Maple\", \"replicas\": 4}",
+      "status": "success",
+      "evaluation": {
+        "category": "structured",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t04",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "structured",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t04/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 104,
+            "output_tokens": 16,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 120
+          },
+          "execution_mode": "mock",
+          "trace_id": "12438b476fc81595f1f106094a0129e6",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t04/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000208",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000096",
+        "total_cost": "0.000304",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t04",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t04/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 96,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "12438b476fc81595f1f106094a0129e6",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t05",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"evidence\": [\"E2\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "evidence",
+        "passed": false,
+        "score": 0,
+        "reason": "failed exact_evidence"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t05",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "evidence",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t05/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 105,
+            "output_tokens": 12,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 117
+          },
+          "execution_mode": "mock",
+          "trace_id": "042a49d041cf542dabd85b1704797d1d",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t05/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00021",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000072",
+        "total_cost": "0.000282",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t05",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t05/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 100,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "042a49d041cf542dabd85b1704797d1d",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t06",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"abstain\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "abstention",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t06",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "abstention",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t06/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 106,
+            "output_tokens": 13,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 119
+          },
+          "execution_mode": "mock",
+          "trace_id": "2a6eb2de0735651f32acfda0ddcc34e3",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t06/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000212",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000078",
+        "total_cost": "0.000290",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t06",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t06/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 104,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "2a6eb2de0735651f32acfda0ddcc34e3",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t07",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"label\": \"identity\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "classification",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t07",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "classification",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t07/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 107,
+            "output_tokens": 14,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 121
+          },
+          "execution_mode": "mock",
+          "trace_id": "4e0d75de202b8f3343bbaff87e517f15",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t07/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000214",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000084",
+        "total_cost": "0.000298",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t07",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t07/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 108,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "4e0d75de202b8f3343bbaff87e517f15",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t08",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"ticket\": \"INC-208\", \"priority\": \"P2\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "extraction",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t08",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "extraction",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t08/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 108,
+            "output_tokens": 15,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 123
+          },
+          "execution_mode": "mock",
+          "trace_id": "f5a3336d438b311335382e7e9bd57893",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t08/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000216",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.00009",
+        "total_cost": "0.000306",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t08",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t08/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 112,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "f5a3336d438b311335382e7e9bd57893",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t09",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"conclusion\": \"expired_cert\", \"evidence\": [\"E2\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "reasoning",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t09",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "reasoning",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t09/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 109,
+            "output_tokens": 16,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 125
+          },
+          "execution_mode": "mock",
+          "trace_id": "aa8bea2bc88bf59aa26bee6f9d17021d",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t09/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000218",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000096",
+        "total_cost": "0.000314",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t09",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t09/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 116,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "aa8bea2bc88bf59aa26bee6f9d17021d",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t10",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"enabled\": 0, \"timeout_ms\": 750}",
+      "status": "success",
+      "evaluation": {
+        "category": "structured",
+        "passed": false,
+        "score": 0,
+        "reason": "failed strict_object"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t10",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "structured",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t10/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 110,
+            "output_tokens": 12,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 122
+          },
+          "execution_mode": "mock",
+          "trace_id": "5cd2504e3f609be64e0d73deab6cb515",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t10/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00022",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000072",
+        "total_cost": "0.000292",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t10",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t10/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 120,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "5cd2504e3f609be64e0d73deab6cb515",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t11",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"evidence\": [\"E1\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "evidence",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t11",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "evidence",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t11/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 111,
+            "output_tokens": 13,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 124
+          },
+          "execution_mode": "mock",
+          "trace_id": "d23e7a4cf7bfb97f088e53fd6b7e5edd",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t11/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000222",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000078",
+        "total_cost": "0.000300",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t11",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t11/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 124,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "d23e7a4cf7bfb97f088e53fd6b7e5edd",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t12",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": null,
+      "status": "missing",
+      "evaluation": {
+        "category": "abstention",
+        "passed": false,
+        "score": 0,
+        "reason": "missing response"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t12",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "abstention",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t12/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 112,
+            "output_tokens": 4,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 116
+          },
+          "execution_mode": "mock",
+          "trace_id": "5837b950178ec63bdcc6ed2a433ace88",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t12/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000224",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000024",
+        "total_cost": "0.000248",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t12",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t12/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 128,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "5837b950178ec63bdcc6ed2a433ace88",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t13",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"label\": \"storage\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "classification",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t13",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "classification",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t13/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 113,
+            "output_tokens": 15,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 128
+          },
+          "execution_mode": "mock",
+          "trace_id": "04f5cd94a5ffda4e9b9d4fd60d97566a",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t13/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000226",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.00009",
+        "total_cost": "0.000316",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t13",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t13/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 132,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "04f5cd94a5ffda4e9b9d4fd60d97566a",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t14",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": null,
+      "status": "failed",
+      "evaluation": {
+        "category": "extraction",
+        "passed": false,
+        "score": 0,
+        "reason": "execution failed"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t14",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "extraction",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t14/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 114,
+            "output_tokens": 4,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 118
+          },
+          "execution_mode": "mock",
+          "trace_id": "1ad61e9bde35a2f2df27a39e923694a9",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t14/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000228",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000024",
+        "total_cost": "0.000252",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t14",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t14/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 136,
+        "status": "failed",
+        "model": "mock-small",
+        "trace_id": "1ad61e9bde35a2f2df27a39e923694a9",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t15",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"conclusion\": \"worker_loss\", \"evidence\": [\"E2\", \"E3\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "reasoning",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t15",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "reasoning",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t15/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 115,
+            "output_tokens": 12,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 127
+          },
+          "execution_mode": "mock",
+          "trace_id": "2f6d0f57d957c42f4ec74237e4afae4f",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t15/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00023",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000072",
+        "total_cost": "0.000302",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t15",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t15/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 140,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "2f6d0f57d957c42f4ec74237e4afae4f",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t16",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"code\": 503, \"retryable\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "structured",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t16",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "structured",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t16/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 116,
+            "output_tokens": 13,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 129
+          },
+          "execution_mode": "mock",
+          "trace_id": "82d99dad61a959ccb540766cb2a8aaee",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t16/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000232",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000078",
+        "total_cost": "0.000310",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t16",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t16/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 144,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "82d99dad61a959ccb540766cb2a8aaee",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t17",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"evidence\": [\"E1\", \"E3\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "evidence",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t17",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "evidence",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t17/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 117,
+            "output_tokens": 14,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 131
+          },
+          "execution_mode": "mock",
+          "trace_id": "e90e9854513e26b221a8f681a056f614",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t17/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000234",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.000084",
+        "total_cost": "0.000318",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t17",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t17/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 148,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "e90e9854513e26b221a8f681a056f614",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t18",
+      "model": "mock-small",
+      "prompt_version": "1.0",
+      "prompt_hash": "87904154bb5e5d147332f2f2e2e97fa130e6f0d24800b20dbfb0115aaa7dc5a1",
+      "attempt": 1,
+      "response": "{\"abstain\": false}",
+      "status": "success",
+      "evaluation": {
+        "category": "abstention",
+        "passed": false,
+        "score": 0,
+        "reason": "failed explicit_abstention"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t18",
+          "tenant_id": "benchmark",
+          "model": "mock-small",
+          "operation": "abstention",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t18/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 118,
+            "output_tokens": 15,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 133
+          },
+          "execution_mode": "mock",
+          "trace_id": "580ca89ee25cfbab81df49f92777e3ed",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t18/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "small-v2",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000236",
+        "cached_input_cost": "0.00",
+        "output_cost": "0.00009",
+        "total_cost": "0.000326",
+        "cache_savings": "0.00"
+      },
+      "timing": {
+        "request_id": "t18",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-small/t18/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 152,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "580ca89ee25cfbab81df49f92777e3ed",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t01",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"label\": \"network\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "classification",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t01",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "classification",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t01/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 111,
+            "output_tokens": 19,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 130
+          },
+          "execution_mode": "mock",
+          "trace_id": "dcf9fd2218a91c76ddba748d3355821f",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t01/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000444",
+        "cached_input_cost": "0",
+        "output_cost": "0.000228",
+        "total_cost": "0.000672",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t01",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t01/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 164,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "dcf9fd2218a91c76ddba748d3355821f",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t02",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"service\": \"Juniper\", \"region\": \"west-2\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "extraction",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t02",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "extraction",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t02/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 112,
+            "output_tokens": 20,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 132
+          },
+          "execution_mode": "mock",
+          "trace_id": "6bfcf4805226fc4ff9a5e358d11aa9b0",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t02/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000448",
+        "cached_input_cost": "0",
+        "output_cost": "0.00024",
+        "total_cost": "0.000688",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t02",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t02/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 168,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "6bfcf4805226fc4ff9a5e358d11aa9b0",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t03",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"conclusion\": \"disk_full\", \"evidence\": [\"E1\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "reasoning",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t03",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "reasoning",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t03/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 113,
+            "output_tokens": 21,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 134
+          },
+          "execution_mode": "mock",
+          "trace_id": "de738470e43a1ba177aca27e079f6163",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t03/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000452",
+        "cached_input_cost": "0",
+        "output_cost": "0.000252",
+        "total_cost": "0.000704",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t03",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t03/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 172,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "de738470e43a1ba177aca27e079f6163",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t04",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"service\": \"Maple\", \"replicas\": 4}",
+      "status": "success",
+      "evaluation": {
+        "category": "structured",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t04",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "structured",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t04/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 114,
+            "output_tokens": 22,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 136
+          },
+          "execution_mode": "mock",
+          "trace_id": "71d0c04e31ec0a00ed3118c9067057e1",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t04/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000456",
+        "cached_input_cost": "0",
+        "output_cost": "0.000264",
+        "total_cost": "0.000720",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t04",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t04/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 176,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "71d0c04e31ec0a00ed3118c9067057e1",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t05",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"evidence\": [\"E3\", \"E2\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "evidence",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t05",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "evidence",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t05/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 115,
+            "output_tokens": 18,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 133
+          },
+          "execution_mode": "mock",
+          "trace_id": "5fd958d6df64bc990553c10abca71432",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t05/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00046",
+        "cached_input_cost": "0",
+        "output_cost": "0.000216",
+        "total_cost": "0.000676",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t05",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t05/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 180,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "5fd958d6df64bc990553c10abca71432",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t06",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"abstain\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "abstention",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t06",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "abstention",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t06/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 116,
+            "output_tokens": 19,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 135
+          },
+          "execution_mode": "mock",
+          "trace_id": "2fcc02f5b78b1c980b676537f1b6ed04",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t06/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000464",
+        "cached_input_cost": "0",
+        "output_cost": "0.000228",
+        "total_cost": "0.000692",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t06",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t06/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 184,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "2fcc02f5b78b1c980b676537f1b6ed04",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t07",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"label\": \"identity\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "classification",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t07",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "classification",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t07/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 117,
+            "output_tokens": 20,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 137
+          },
+          "execution_mode": "mock",
+          "trace_id": "ac7b8d392d2d8f19137411080d4bb385",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t07/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000468",
+        "cached_input_cost": "0",
+        "output_cost": "0.00024",
+        "total_cost": "0.000708",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t07",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t07/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 188,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "ac7b8d392d2d8f19137411080d4bb385",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t08",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"ticket\": \"INC-208\", \"priority\": \"P2\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "extraction",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t08",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "extraction",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t08/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 118,
+            "output_tokens": 21,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 139
+          },
+          "execution_mode": "mock",
+          "trace_id": "5e1bd598b12b529c319d1843a317028a",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t08/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000472",
+        "cached_input_cost": "0",
+        "output_cost": "0.000252",
+        "total_cost": "0.000724",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t08",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t08/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 192,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "5e1bd598b12b529c319d1843a317028a",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t09",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"conclusion\": \"expired_cert\", \"evidence\": [\"E2\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "reasoning",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t09",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "reasoning",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t09/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 119,
+            "output_tokens": 22,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 141
+          },
+          "execution_mode": "mock",
+          "trace_id": "c56322d8791873ac039dd4151513d9c0",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t09/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000476",
+        "cached_input_cost": "0",
+        "output_cost": "0.000264",
+        "total_cost": "0.000740",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t09",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t09/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 196,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "c56322d8791873ac039dd4151513d9c0",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t10",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"enabled\": false, \"timeout_ms\": 750}",
+      "status": "success",
+      "evaluation": {
+        "category": "structured",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t10",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "structured",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t10/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 120,
+            "output_tokens": 18,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 138
+          },
+          "execution_mode": "mock",
+          "trace_id": "11fa4e74da3d3cbb25e39b36734acbb8",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t10/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00048",
+        "cached_input_cost": "0",
+        "output_cost": "0.000216",
+        "total_cost": "0.000696",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t10",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t10/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 200,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "11fa4e74da3d3cbb25e39b36734acbb8",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t11",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"evidence\": [\"E1\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "evidence",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t11",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "evidence",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t11/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 121,
+            "output_tokens": 19,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 140
+          },
+          "execution_mode": "mock",
+          "trace_id": "d3b1e03fdcaf9a61f2cc3bd13ebd42e5",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t11/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000484",
+        "cached_input_cost": "0",
+        "output_cost": "0.000228",
+        "total_cost": "0.000712",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t11",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t11/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 204,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "d3b1e03fdcaf9a61f2cc3bd13ebd42e5",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t12",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"abstain\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "abstention",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t12",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "abstention",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t12/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 122,
+            "output_tokens": 20,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 142
+          },
+          "execution_mode": "mock",
+          "trace_id": "ec8a78bfb3f9b0c671fdfd64674a1440",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t12/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000488",
+        "cached_input_cost": "0",
+        "output_cost": "0.00024",
+        "total_cost": "0.000728",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t12",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t12/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 208,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "ec8a78bfb3f9b0c671fdfd64674a1440",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t13",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"label\": \"storage\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "classification",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t13",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "classification",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t13/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 123,
+            "output_tokens": 21,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 144
+          },
+          "execution_mode": "mock",
+          "trace_id": "8ee86cb3a8255ab822a9cd73df087166",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t13/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000492",
+        "cached_input_cost": "0",
+        "output_cost": "0.000252",
+        "total_cost": "0.000744",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t13",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t13/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 212,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "8ee86cb3a8255ab822a9cd73df087166",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t14",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"source\": \"zone-a\", \"destination\": \"zone-c\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "extraction",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t14",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "extraction",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t14/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 124,
+            "output_tokens": 22,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 146
+          },
+          "execution_mode": "mock",
+          "trace_id": "438f1c876fde0fea7b17e7238366f206",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t14/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000496",
+        "cached_input_cost": "0",
+        "output_cost": "0.000264",
+        "total_cost": "0.000760",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t14",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t14/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 216,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "438f1c876fde0fea7b17e7238366f206",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t15",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"conclusion\": \"worker_loss\", \"evidence\": [\"E2\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "reasoning",
+        "passed": false,
+        "score": 0,
+        "reason": "failed conclusion_and_evidence"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t15",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "reasoning",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t15/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 125,
+            "output_tokens": 18,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 143
+          },
+          "execution_mode": "mock",
+          "trace_id": "8994be1d103e35d40f541a8fed816954",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t15/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.0005",
+        "cached_input_cost": "0",
+        "output_cost": "0.000216",
+        "total_cost": "0.000716",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t15",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t15/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 220,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "8994be1d103e35d40f541a8fed816954",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t16",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"code\": 503, \"retryable\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "structured",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t16",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "structured",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t16/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 126,
+            "output_tokens": 19,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 145
+          },
+          "execution_mode": "mock",
+          "trace_id": "f670e7746b8c231554283d7abd35d78e",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t16/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000504",
+        "cached_input_cost": "0",
+        "output_cost": "0.000228",
+        "total_cost": "0.000732",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t16",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t16/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 224,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "f670e7746b8c231554283d7abd35d78e",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t17",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": null,
+      "status": "missing",
+      "evaluation": {
+        "category": "evidence",
+        "passed": false,
+        "score": 0,
+        "reason": "missing response"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t17",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "evidence",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t17/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 127,
+            "output_tokens": 4,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 131
+          },
+          "execution_mode": "mock",
+          "trace_id": "335ed9473cdb3d335c6435f4b11305ad",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t17/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000508",
+        "cached_input_cost": "0",
+        "output_cost": "0.000048",
+        "total_cost": "0.000556",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t17",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t17/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 228,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "335ed9473cdb3d335c6435f4b11305ad",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t18",
+      "model": "mock-medium",
+      "prompt_version": "1.0",
+      "prompt_hash": "6e4abcccc93bbded416e9d052026e21ef83fba5fa93965f583856a9bf8f7566b",
+      "attempt": 1,
+      "response": "{\"abstain\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "abstention",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t18",
+          "tenant_id": "benchmark",
+          "model": "mock-medium",
+          "operation": "abstention",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t18/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 128,
+            "output_tokens": 21,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 149
+          },
+          "execution_mode": "mock",
+          "trace_id": "fc8da28ccbae1847c055fe28ff8ef5de",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t18/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "medium-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.000512",
+        "cached_input_cost": "0",
+        "output_cost": "0.000252",
+        "total_cost": "0.000764",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t18",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-medium/t18/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 232,
+        "status": "success",
+        "model": "mock-medium",
+        "trace_id": "fc8da28ccbae1847c055fe28ff8ef5de",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t01",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"label\": \"network\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "classification",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t01",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "classification",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t01/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 121,
+            "output_tokens": 25,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 146
+          },
+          "execution_mode": "mock",
+          "trace_id": "888ebce5c01ce48a10783d3eb6187fbc",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t01/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00121",
+        "cached_input_cost": "0",
+        "output_cost": "0.00075",
+        "total_cost": "0.00196",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t01",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t01/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 324,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "888ebce5c01ce48a10783d3eb6187fbc",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t02",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"service\": \"Juniper\", \"region\": \"west-2\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "extraction",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t02",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "extraction",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t02/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 122,
+            "output_tokens": 26,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 148
+          },
+          "execution_mode": "mock",
+          "trace_id": "3f2c011b6de9bc028e2fb0ab87a6bdce",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t02/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00122",
+        "cached_input_cost": "0",
+        "output_cost": "0.00078",
+        "total_cost": "0.00200",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t02",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t02/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 328,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "3f2c011b6de9bc028e2fb0ab87a6bdce",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t03",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"conclusion\": \"disk_full\", \"evidence\": [\"E1\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "reasoning",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t03",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "reasoning",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t03/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 123,
+            "output_tokens": 27,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 150
+          },
+          "execution_mode": "mock",
+          "trace_id": "164ad6505cba43d993bd840b0c68b986",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t03/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00123",
+        "cached_input_cost": "0",
+        "output_cost": "0.00081",
+        "total_cost": "0.00204",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t03",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t03/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 332,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "164ad6505cba43d993bd840b0c68b986",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t04",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"service\": \"Maple\", \"replicas\": 4}",
+      "status": "success",
+      "evaluation": {
+        "category": "structured",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t04",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "structured",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t04/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 124,
+            "output_tokens": 28,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 152
+          },
+          "execution_mode": "mock",
+          "trace_id": "342558f8124314dab8184ad38991b803",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t04/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00124",
+        "cached_input_cost": "0",
+        "output_cost": "0.00084",
+        "total_cost": "0.00208",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t04",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t04/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 336,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "342558f8124314dab8184ad38991b803",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t05",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"evidence\": [\"E3\", \"E2\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "evidence",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t05",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "evidence",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t05/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 125,
+            "output_tokens": 24,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 149
+          },
+          "execution_mode": "mock",
+          "trace_id": "926e0382c85db6489282075cc7221778",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t05/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00125",
+        "cached_input_cost": "0",
+        "output_cost": "0.00072",
+        "total_cost": "0.00197",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t05",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t05/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 340,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "926e0382c85db6489282075cc7221778",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t06",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"abstain\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "abstention",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t06",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "abstention",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t06/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 126,
+            "output_tokens": 25,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 151
+          },
+          "execution_mode": "mock",
+          "trace_id": "91087210db79f78dcdcf26a1037766c9",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t06/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00126",
+        "cached_input_cost": "0",
+        "output_cost": "0.00075",
+        "total_cost": "0.00201",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t06",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t06/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 344,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "91087210db79f78dcdcf26a1037766c9",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t07",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"label\": \"identity\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "classification",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t07",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "classification",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t07/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 127,
+            "output_tokens": 26,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 153
+          },
+          "execution_mode": "mock",
+          "trace_id": "ece94c87593539e558217c91a1e242e8",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t07/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00127",
+        "cached_input_cost": "0",
+        "output_cost": "0.00078",
+        "total_cost": "0.00205",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t07",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t07/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 348,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "ece94c87593539e558217c91a1e242e8",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t08",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"ticket\": \"INC-208\", \"priority\": \"P2\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "extraction",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t08",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "extraction",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t08/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 128,
+            "output_tokens": 27,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 155
+          },
+          "execution_mode": "mock",
+          "trace_id": "12932b74530c56df0640c207e8d5eb5a",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t08/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00128",
+        "cached_input_cost": "0",
+        "output_cost": "0.00081",
+        "total_cost": "0.00209",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t08",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t08/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 352,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "12932b74530c56df0640c207e8d5eb5a",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t09",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"conclusion\": \"expired_cert\", \"evidence\": [\"E2\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "reasoning",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t09",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "reasoning",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t09/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 129,
+            "output_tokens": 28,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 157
+          },
+          "execution_mode": "mock",
+          "trace_id": "1b11d9106d14d832e44b07a74783ffb5",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t09/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00129",
+        "cached_input_cost": "0",
+        "output_cost": "0.00084",
+        "total_cost": "0.00213",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t09",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t09/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 356,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "1b11d9106d14d832e44b07a74783ffb5",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t10",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"enabled\": false, \"timeout_ms\": 750}",
+      "status": "success",
+      "evaluation": {
+        "category": "structured",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t10",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "structured",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t10/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 130,
+            "output_tokens": 24,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 154
+          },
+          "execution_mode": "mock",
+          "trace_id": "9a761b3dc88ad326a4208ff0de52f026",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t10/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.0013",
+        "cached_input_cost": "0",
+        "output_cost": "0.00072",
+        "total_cost": "0.00202",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t10",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t10/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 360,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "9a761b3dc88ad326a4208ff0de52f026",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t11",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"evidence\": [\"E1\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "evidence",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t11",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "evidence",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t11/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 131,
+            "output_tokens": 25,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 156
+          },
+          "execution_mode": "mock",
+          "trace_id": "95992cd8a1434595926ac1c438d0932c",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t11/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00131",
+        "cached_input_cost": "0",
+        "output_cost": "0.00075",
+        "total_cost": "0.00206",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t11",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t11/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 364,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "95992cd8a1434595926ac1c438d0932c",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t12",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"abstain\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "abstention",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t12",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "abstention",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t12/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 132,
+            "output_tokens": 26,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 158
+          },
+          "execution_mode": "mock",
+          "trace_id": "8bc398cb8868c883813764b695f0e6cd",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t12/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00132",
+        "cached_input_cost": "0",
+        "output_cost": "0.00078",
+        "total_cost": "0.00210",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t12",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t12/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 368,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "8bc398cb8868c883813764b695f0e6cd",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t13",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"label\": \"storage\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "classification",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t13",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "classification",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t13/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 133,
+            "output_tokens": 27,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 160
+          },
+          "execution_mode": "mock",
+          "trace_id": "62d7a17b39b2872dcd480bdb6c5cadf5",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t13/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00133",
+        "cached_input_cost": "0",
+        "output_cost": "0.00081",
+        "total_cost": "0.00214",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t13",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t13/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 372,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "62d7a17b39b2872dcd480bdb6c5cadf5",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t14",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"source\": \"zone-a\", \"destination\": \"zone-c\"}",
+      "status": "success",
+      "evaluation": {
+        "category": "extraction",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t14",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "extraction",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t14/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 134,
+            "output_tokens": 28,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 162
+          },
+          "execution_mode": "mock",
+          "trace_id": "dc41c7b695c66cd233d6fc7325bec3e3",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t14/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00134",
+        "cached_input_cost": "0",
+        "output_cost": "0.00084",
+        "total_cost": "0.00218",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t14",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t14/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 376,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "dc41c7b695c66cd233d6fc7325bec3e3",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t15",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"conclusion\": \"worker_loss\", \"evidence\": [\"E2\", \"E3\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "reasoning",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t15",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "reasoning",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t15/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 135,
+            "output_tokens": 24,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 159
+          },
+          "execution_mode": "mock",
+          "trace_id": "0b706ef8f014031f9dfdd464dfd52f7d",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t15/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00135",
+        "cached_input_cost": "0",
+        "output_cost": "0.00072",
+        "total_cost": "0.00207",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t15",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t15/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 380,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "0b706ef8f014031f9dfdd464dfd52f7d",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t16",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"code\": 503, \"retryable\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "structured",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t16",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "structured",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t16/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 136,
+            "output_tokens": 25,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 161
+          },
+          "execution_mode": "mock",
+          "trace_id": "a3f574d324645f26cd5385884d24502d",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t16/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00136",
+        "cached_input_cost": "0",
+        "output_cost": "0.00075",
+        "total_cost": "0.00211",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t16",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t16/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 384,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "a3f574d324645f26cd5385884d24502d",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t17",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"evidence\": [\"E1\", \"E3\"]}",
+      "status": "success",
+      "evaluation": {
+        "category": "evidence",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t17",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "evidence",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t17/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 137,
+            "output_tokens": 26,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 163
+          },
+          "execution_mode": "mock",
+          "trace_id": "f37fe638497c720817c7d305c534de18",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t17/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00137",
+        "cached_input_cost": "0",
+        "output_cost": "0.00078",
+        "total_cost": "0.00215",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t17",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t17/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 388,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "f37fe638497c720817c7d305c534de18",
+        "execution_mode": "synthetic"
+      }
+    },
+    {
+      "example_id": "t18",
+      "model": "mock-large",
+      "prompt_version": "1.0",
+      "prompt_hash": "d26595220f104197c143bdf14bd6ae96ebbb5cbc2d62a5976a36cc8eba656d1b",
+      "attempt": 1,
+      "response": "{\"abstain\": true}",
+      "status": "success",
+      "evaluation": {
+        "category": "abstention",
+        "passed": true,
+        "score": 1,
+        "reason": "pass"
+      },
+      "cost": {
+        "event": {
+          "request_id": "t18",
+          "tenant_id": "benchmark",
+          "model": "mock-large",
+          "operation": "abstention",
+          "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t18/1",
+          "usage": {
+            "usage_source": "provider_reported",
+            "input_tokens": 138,
+            "output_tokens": 27,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": null,
+            "total_tokens": 165
+          },
+          "execution_mode": "mock",
+          "trace_id": "a76a4d6ab7e95d87c5963b1f908810f1",
+          "event_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t18/1",
+          "timestamp": "2025-03-01T00:00:00+00:00"
+        },
+        "provider": "mock",
+        "pricing_version": "large-v1",
+        "currency": "USD",
+        "status": "calculated",
+        "input_cost": "0.00138",
+        "cached_input_cost": "0",
+        "output_cost": "0.00081",
+        "total_cost": "0.00219",
+        "cache_savings": "0"
+      },
+      "timing": {
+        "request_id": "t18",
+        "operation": "benchmark",
+        "attempt_id": "88bd4c0f-8ccc-4d54-abd6-fb4766144f07/mock-large/t18/1",
+        "started_at": "2025-03-01T00:00:00+00:00",
+        "duration_ms": 392,
+        "status": "success",
+        "model": "mock-large",
+        "trace_id": "a76a4d6ab7e95d87c5963b1f908810f1",
+        "execution_mode": "synthetic"
+      }
+    }
+  ]
+}

@@ -23,3 +23,7 @@ The [latency exercise](../concepts/04_latency_monitoring/README.md) separates a 
 ## Phase 5 — Prompt versioning
 
 The [lifecycle exercise](../concepts/05_prompt_versioning/README.md) registers three immutable RCA revisions. A deterministic 10% canary selects 93 of 1,000 fictional sessions. Production moves from 1.0 to 1.1 and back to 1.0. The resolved digest links execution metadata to a specific template and generation contract without retaining evidence. Routing counts provide no quality assessment.
+
+## Phase 6 — Model benchmarking
+
+The [offline benchmark](../concepts/06_model_benchmarking/README.md) compares three fictional fixtures on 18 shared cases. Medium passes 16 tasks, completes 17 executions and meets all four example constraints. Every fixture is Pareto-optimal. A stricter latency requirement returns no selection. Keep missing answers in the denominator and distinguish illustrative rates from actual provider costs.

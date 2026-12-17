@@ -21,3 +21,7 @@ For a design interview, sketch the request tree and explain how context crosses 
 ## Phase 5 — Prompt versioning
 
 [Practice ten lifecycle questions](../concepts/05_prompt_versioning/interview_questions.md). Explain why an immutable artifact can have a mutable production alias. Walk through a concurrent promotion, stale canary routing and the trace evidence needed to verify rollback.
+
+## Phase 6 — Model benchmarking
+
+[Practice ten model comparison questions](../concepts/06_model_benchmarking/interview_questions.md). Explain why a model can be Pareto-optimal yet ineligible. Recalculate cost per successful task with failed calls included and discuss how missing prices affect a recommendation.

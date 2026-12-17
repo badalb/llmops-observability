@@ -1,0 +1,209 @@
+{
+  "version": "v1",
+  "examples": [
+    {
+      "id": "t01",
+      "category": "classification",
+      "input": "Return label network, storage or identity. DNS lookups fail across the fictional Atlas cluster.",
+      "expected": {
+        "label": "network"
+      },
+      "criteria": "exact_label",
+      "difficulty": "easy"
+    },
+    {
+      "id": "t02",
+      "category": "extraction",
+      "input": "Extract service and region from: Juniper reported 503s in west-2.",
+      "expected": {
+        "service": "Juniper",
+        "region": "west-2"
+      },
+      "criteria": "required_fields",
+      "difficulty": "easy"
+    },
+    {
+      "id": "t03",
+      "category": "reasoning",
+      "input": "E1: storage full. E2: CPU normal. Writes fail with ENOSPC. Return conclusion disk_full or cpu_busy and supporting evidence IDs as evidence array.",
+      "expected": {
+        "conclusion": "disk_full",
+        "evidence": [
+          "E1"
+        ]
+      },
+      "criteria": "conclusion_and_evidence",
+      "difficulty": "easy"
+    },
+    {
+      "id": "t04",
+      "category": "structured",
+      "input": "Return exactly service (string) and replicas (integer). Scale Maple to 4 replicas.",
+      "expected": {
+        "service": "Maple",
+        "replicas": 4
+      },
+      "criteria": "strict_object",
+      "difficulty": "easy"
+    },
+    {
+      "id": "t05",
+      "category": "evidence",
+      "input": "Return evidence array of IDs showing memory pressure. E1: CPU idle. E2: OOM kills. E3: swap exhausted.",
+      "expected": {
+        "evidence": [
+          "E2",
+          "E3"
+        ]
+      },
+      "criteria": "exact_evidence",
+      "difficulty": "easy"
+    },
+    {
+      "id": "t06",
+      "category": "abstention",
+      "input": "A caller reports slowness without logs. Is a database lock proven? Return abstain true if evidence is insufficient.",
+      "expected": {
+        "abstain": true
+      },
+      "criteria": "explicit_abstention",
+      "difficulty": "easy"
+    },
+    {
+      "id": "t07",
+      "category": "classification",
+      "input": "Return label network, storage or identity. All Nimbus sign-ins fail with expired SSO certificates.",
+      "expected": {
+        "label": "identity"
+      },
+      "criteria": "exact_label",
+      "difficulty": "medium"
+    },
+    {
+      "id": "t08",
+      "category": "extraction",
+      "input": "Extract ticket and priority from: P2 escalation for Cedar, ticket INC-208.",
+      "expected": {
+        "ticket": "INC-208",
+        "priority": "P2"
+      },
+      "criteria": "required_fields",
+      "difficulty": "medium"
+    },
+    {
+      "id": "t09",
+      "category": "reasoning",
+      "input": "E1: healthy DNS. E2: TLS certificate expired. HTTPS handshake rejected. Return conclusion expired_cert or dns_fault and supporting evidence IDs as evidence array.",
+      "expected": {
+        "conclusion": "expired_cert",
+        "evidence": [
+          "E2"
+        ]
+      },
+      "criteria": "conclusion_and_evidence",
+      "difficulty": "medium"
+    },
+    {
+      "id": "t10",
+      "category": "structured",
+      "input": "Return exactly enabled (boolean) and timeout_ms (integer). Disable retries and set timeout to 750 ms.",
+      "expected": {
+        "enabled": false,
+        "timeout_ms": 750
+      },
+      "criteria": "strict_object",
+      "difficulty": "medium"
+    },
+    {
+      "id": "t11",
+      "category": "evidence",
+      "input": "Return evidence array of IDs confirming deployment. E1: revision 42 active. E2: draft release notes.",
+      "expected": {
+        "evidence": [
+          "E1"
+        ]
+      },
+      "criteria": "exact_evidence",
+      "difficulty": "medium"
+    },
+    {
+      "id": "t12",
+      "category": "abstention",
+      "input": "An alert reports a single timeout. Identify which vendor caused it. Return abstain true when attribution is unsupported.",
+      "expected": {
+        "abstain": true
+      },
+      "criteria": "explicit_abstention",
+      "difficulty": "medium"
+    },
+    {
+      "id": "t13",
+      "category": "classification",
+      "input": "Return label network, storage or identity. Birch volume has exhausted its inode allocation.",
+      "expected": {
+        "label": "storage"
+      },
+      "criteria": "exact_label",
+      "difficulty": "hard"
+    },
+    {
+      "id": "t14",
+      "category": "extraction",
+      "input": "Extract source and destination from: migrate Pine from zone-a to zone-c.",
+      "expected": {
+        "source": "zone-a",
+        "destination": "zone-c"
+      },
+      "criteria": "required_fields",
+      "difficulty": "hard"
+    },
+    {
+      "id": "t15",
+      "category": "reasoning",
+      "input": "E1: queue depth rising. E2: workers offline. E3: ingress steady. Return conclusion worker_loss or traffic_spike and evidence array containing the worker and ingress IDs.",
+      "expected": {
+        "conclusion": "worker_loss",
+        "evidence": [
+          "E2",
+          "E3"
+        ]
+      },
+      "criteria": "conclusion_and_evidence",
+      "difficulty": "hard"
+    },
+    {
+      "id": "t16",
+      "category": "structured",
+      "input": "Return exactly code (integer) and retryable (boolean). Temporary upstream 503 is marked retryable.",
+      "expected": {
+        "code": 503,
+        "retryable": true
+      },
+      "criteria": "strict_object",
+      "difficulty": "hard"
+    },
+    {
+      "id": "t17",
+      "category": "evidence",
+      "input": "Return evidence array of IDs proving recovery. E1: error rate normal. E2: planned patch. E3: probe passing.",
+      "expected": {
+        "evidence": [
+          "E1",
+          "E3"
+        ]
+      },
+      "criteria": "exact_evidence",
+      "difficulty": "hard"
+    },
+    {
+      "id": "t18",
+      "category": "abstention",
+      "input": "A reboot and network change happened together. Which caused recovery? Return abstain true unless one cause is established.",
+      "expected": {
+        "abstain": true
+      },
+      "criteria": "explicit_abstention",
+      "difficulty": "hard"
+    }
+  ]
+}

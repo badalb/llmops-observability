@@ -22,7 +22,7 @@ class LatencyRecord:
     status: Literal["success", "failed", "timed_out", "cancelled"] = "success"
     model: str | None = None
     trace_id: str | None = None
-    execution_mode: Literal["mock", "synthetic"] = "mock"
+    execution_mode: Literal["mock", "synthetic", "live"] = "mock"
 
     def __post_init__(self):
         if not isfinite(self.duration_ms) or self.duration_ms < 0:

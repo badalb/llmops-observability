@@ -10,13 +10,13 @@ Learn to diagnose individual requests, relate latency and usage to cost, and eva
 
 ## Technology stack
 
-Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for future live calls, python-dotenv for local configuration and pytest for testing.
+Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for optional live benchmarks, python-dotenv for local configuration and pytest for testing.
 
 ## Project structure
 
-- `concepts/` contains five runnable exercises and five outlines.
+- `concepts/` contains six runnable exercises and four outlines.
 - `common/config.py` reads shared settings. `common/telemetry.py` creates isolated tracing providers.
-- `tests/` contains offline configuration, tracing, token, cost, latency and prompt lifecycle tests.
+- `tests/` contains offline configuration, tracing, token, cost, latency, prompt lifecycle and benchmarking tests.
 - `docs/` contains the [interview guide](docs/interview_guide.md), [learning summary](docs/learning_summary.md) and future architecture and production notes.
 - `requirements.txt` lists dependencies. `pyproject.toml` defines project metadata and pytest settings.
 
@@ -27,7 +27,7 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for futu
 3. [Cost monitoring](concepts/03_cost_monitoring/README.md) — **Completed** — Price usage by execution date and monitor tenant budgets.
 4. [Latency monitoring](concepts/04_latency_monitoring/README.md) — **Completed** — Measure request latency, streaming progress, tail percentiles and budget overruns.
 5. [Prompt versioning](concepts/05_prompt_versioning/README.md) — **Completed** — Register immutable revisions, route a canary and roll back production.
-6. [Model benchmarking](concepts/06_model_benchmarking/README.md) — Compare models on a fixed workload.
+6. [Model benchmarking](concepts/06_model_benchmarking/README.md) — **Completed** — Compare three fictional models on a common golden dataset.
 7. [Continuous evaluation](concepts/07_continuous_evaluation/README.md) — Score recurring samples against a rubric.
 8. [Quality regression](concepts/08_quality_regression/README.md) — Detect changes against a quality baseline.
 9. [Agent observability](concepts/09_agent_observability/README.md) — Trace tool calls, retries and agent decisions.
@@ -84,6 +84,14 @@ The [prompt lifecycle demo](concepts/05_prompt_versioning/README.md) renders fic
 python -m concepts.05_prompt_versioning.demo
 ```
 
+## Run Phase 6
+
+The [model benchmark](concepts/06_model_benchmarking/README.md) defaults to offline fixtures. Add `--json` for the full per-attempt report. Optional live execution requires explicit model IDs, example and call limits, live settings and the live flag.
+
+```sh
+python -m concepts.06_model_benchmarking.demo
+```
+
 ## Tests
 
 ```sh
@@ -96,4 +104,4 @@ After installation the tests run offline without credentials or external service
 
 Call `common.config.load_settings()` to read settings. Environment variables override the root `.env` file. With no configuration, `LLM_EXECUTION_MODE=mock` ignores credentials and `OPENAI_MODEL` defaults to `gpt-4o-mini`.
 
-To customize settings, copy `.env.example` to `.env` if you have no local file. Setting `LLM_EXECUTION_MODE=live` requires a nonempty `OPENAI_API_KEY`. Phase 0 only validates configuration. Future live exercises may incur charges. Keep secrets out of version control and never log credentials or serialize settings into telemetry.
+To customize settings, copy `.env.example` to `.env` if you have no local file. Setting `LLM_EXECUTION_MODE=live` requires a nonempty `OPENAI_API_KEY`. Phase 0 only validates configuration. Optional live benchmarks may incur charges. Keep secrets out of version control and never log credentials or serialize settings into telemetry.
