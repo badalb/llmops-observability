@@ -33,3 +33,7 @@ For a design interview, sketch the request tree and explain how context crosses 
 ## Phase 8 — Quality regression detection
 
 [Practice ten gate design questions](../concepts/08_quality_regression/interview_questions.md). Explain why a stable aggregate can hide a critical regression and determine the CI outcome when a confirmed quality violation coincides with unavailable cost.
+
+## Phase 9 — Agent observability
+
+[Practice ten agent questions](../concepts/09_agent_observability/interview_questions.md). Trace a child failure to its originating tool, explain how retry costs differ from duplicate telemetry, and distinguish a useful repeat from a no-progress loop.

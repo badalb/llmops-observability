@@ -35,3 +35,7 @@ The [continuous evaluation replay](../concepts/07_continuous_evaluation/README.m
 ## Phase 8 — Quality regression detection
 
 The [offline regression gate](../concepts/08_quality_regression/README.md) compares candidates with an explicitly approved Phase 7 run. Fixing t15 and breaking t04 leaves success at 16/18 while structured output falls to 2/3. A critical threshold blocks the candidate. Missing evidence and incompatible methods prevent eligibility. Approval of a replacement reference is a separate operation.
+
+## Phase 9 — Agent observability
+
+The [agent replay](../concepts/09_agent_observability/README.md) distinguishes 17 root tasks from 19 agent executions. Five tasks achieve their goals and four also follow compliant trajectories. A shared meter accounts for delegated work once. Separate authorization outcomes, execution attempts, progress fingerprints and terminal reasons explain why a workflow stopped.
