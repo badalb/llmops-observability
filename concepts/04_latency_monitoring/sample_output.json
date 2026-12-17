@@ -1,0 +1,1063 @@
+{
+  "measured_local_mock": {
+    "records": [
+      {
+        "request_id": "local",
+        "operation": "retrieval",
+        "attempt_id": "retrieval",
+        "started_at": "2026-12-17 06:34:35.471379+00:00",
+        "duration_ms": 3.781333100050688,
+        "status": "success",
+        "model": null,
+        "trace_id": "a21783681b51316724a1432c567aac63",
+        "execution_mode": "mock"
+      },
+      {
+        "request_id": "local",
+        "operation": "context_building",
+        "attempt_id": "context_building",
+        "started_at": "2026-12-17 06:34:35.475363+00:00",
+        "duration_ms": 1.2982501648366451,
+        "status": "success",
+        "model": null,
+        "trace_id": "a21783681b51316724a1432c567aac63",
+        "execution_mode": "mock"
+      },
+      {
+        "request_id": "local",
+        "operation": "tool_execution",
+        "attempt_id": "tool_execution",
+        "started_at": "2026-12-17 06:34:35.476734+00:00",
+        "duration_ms": 2.5060418993234634,
+        "status": "success",
+        "model": null,
+        "trace_id": "a21783681b51316724a1432c567aac63",
+        "execution_mode": "mock"
+      },
+      {
+        "request_id": "local",
+        "operation": "llm_generation",
+        "attempt_id": "generate",
+        "started_at": "2026-12-17 06:34:35.479300+00:00",
+        "duration_ms": 7.094083819538355,
+        "status": "success",
+        "model": "mock-small",
+        "trace_id": "a21783681b51316724a1432c567aac63",
+        "execution_mode": "mock"
+      },
+      {
+        "request_id": "local",
+        "operation": "response_validation",
+        "attempt_id": "validate",
+        "started_at": "2026-12-17 06:34:35.486447+00:00",
+        "duration_ms": 1.0612918995320797,
+        "status": "success",
+        "model": null,
+        "trace_id": "a21783681b51316724a1432c567aac63",
+        "execution_mode": "mock"
+      },
+      {
+        "request_id": "local",
+        "operation": "request",
+        "attempt_id": "root",
+        "started_at": "2026-12-17 06:34:35.471284+00:00",
+        "duration_ms": 16.191792208701372,
+        "status": "success",
+        "model": null,
+        "trace_id": "a21783681b51316724a1432c567aac63",
+        "execution_mode": "mock"
+      }
+    ],
+    "stream": {
+      "status": "success",
+      "invocation_ms": 0,
+      "first_chunk_ms": 4.063417,
+      "first_content_ms": 4.063417,
+      "final_content_ms": 7.071792,
+      "completion_ms": 7.074292,
+      "observed_ms": 7.074292,
+      "generation_ms": 7.071792,
+      "output_tokens": null,
+      "avg_ms_per_output_token": null,
+      "output_tokens_per_second": null,
+      "inter_chunk_ms": [
+        3.008375
+      ]
+    },
+    "spans": [
+      {
+        "name": "retrieval",
+        "duration_ms": 3.95,
+        "attributes": {
+          "app.operation": "retrieval",
+          "app.status": "success",
+          "app.duration_ms": 3.781333100050688
+        }
+      },
+      {
+        "name": "context_building",
+        "duration_ms": 1.349,
+        "attributes": {
+          "app.operation": "context_building",
+          "app.status": "success",
+          "app.duration_ms": 1.2982501648366451
+        }
+      },
+      {
+        "name": "tool_execution",
+        "duration_ms": 2.543,
+        "attributes": {
+          "app.operation": "tool_execution",
+          "app.status": "success",
+          "app.duration_ms": 2.5060418993234634
+        }
+      },
+      {
+        "name": "llm_generation",
+        "duration_ms": 7.128,
+        "attributes": {
+          "gen_ai.request.model": "mock-small",
+          "gen_ai.response.time_to_first_chunk": 0.004063417000000001,
+          "app.operation": "llm_generation",
+          "app.status": "success",
+          "app.duration_ms": 7.094083819538355
+        }
+      },
+      {
+        "name": "response_validation",
+        "duration_ms": 1.091,
+        "attributes": {
+          "app.operation": "response_validation",
+          "app.status": "success",
+          "app.duration_ms": 1.0612918995320797
+        }
+      },
+      {
+        "name": "request",
+        "duration_ms": 16.285,
+        "attributes": {
+          "app.operation": "request",
+          "app.status": "success",
+          "app.duration_ms": 16.191792208701372
+        }
+      }
+    ],
+    "histograms": [
+      {
+        "metric": "app.operation.duration",
+        "unit": "ms",
+        "labels": {
+          "app.operation": "retrieval",
+          "app.status": "success"
+        },
+        "count": 1,
+        "sum": 3.781333100050688,
+        "bounds": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          50,
+          100,
+          250,
+          500,
+          1000
+        ],
+        "buckets": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "metric": "app.operation.duration",
+        "unit": "ms",
+        "labels": {
+          "app.operation": "context_building",
+          "app.status": "success"
+        },
+        "count": 1,
+        "sum": 1.2982501648366451,
+        "bounds": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          50,
+          100,
+          250,
+          500,
+          1000
+        ],
+        "buckets": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "metric": "app.operation.duration",
+        "unit": "ms",
+        "labels": {
+          "app.operation": "tool_execution",
+          "app.status": "success"
+        },
+        "count": 1,
+        "sum": 2.5060418993234634,
+        "bounds": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          50,
+          100,
+          250,
+          500,
+          1000
+        ],
+        "buckets": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "metric": "app.operation.duration",
+        "unit": "ms",
+        "labels": {
+          "app.operation": "llm_generation",
+          "app.status": "success"
+        },
+        "count": 1,
+        "sum": 7.094083819538355,
+        "bounds": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          50,
+          100,
+          250,
+          500,
+          1000
+        ],
+        "buckets": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "metric": "app.operation.duration",
+        "unit": "ms",
+        "labels": {
+          "app.operation": "response_validation",
+          "app.status": "success"
+        },
+        "count": 1,
+        "sum": 1.0612918995320797,
+        "bounds": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          50,
+          100,
+          250,
+          500,
+          1000
+        ],
+        "buckets": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "metric": "app.operation.duration",
+        "unit": "ms",
+        "labels": {
+          "app.operation": "request",
+          "app.status": "success"
+        },
+        "count": 1,
+        "sum": 16.191792208701372,
+        "bounds": [
+          1,
+          2,
+          5,
+          10,
+          20,
+          50,
+          100,
+          250,
+          500,
+          1000
+        ],
+        "buckets": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  "synthetic": {
+    "scenarios": {
+      "normal": [
+        {
+          "request_id": "normal",
+          "operation": "retrieval",
+          "attempt_id": "normal-0",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 20,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "normal",
+          "operation": "tool_execution",
+          "attempt_id": "normal-1",
+          "started_at": "2025-01-01 00:00:00.020000+00:00",
+          "duration_ms": 15,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "normal",
+          "operation": "context_building",
+          "attempt_id": "normal-2",
+          "started_at": "2025-01-01 00:00:00.035000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "normal",
+          "operation": "llm_generation",
+          "attempt_id": "normal-3",
+          "started_at": "2025-01-01 00:00:00.040000+00:00",
+          "duration_ms": 60,
+          "status": "success",
+          "model": "mock-small",
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "normal",
+          "operation": "response_validation",
+          "attempt_id": "normal-4",
+          "started_at": "2025-01-01 00:00:00.100000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "normal",
+          "operation": "request",
+          "attempt_id": "normal-5",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 105,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        }
+      ],
+      "slow_generation": [
+        {
+          "request_id": "slow_generation",
+          "operation": "retrieval",
+          "attempt_id": "slow_generation-0",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 20,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_generation",
+          "operation": "tool_execution",
+          "attempt_id": "slow_generation-1",
+          "started_at": "2025-01-01 00:00:00.020000+00:00",
+          "duration_ms": 15,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_generation",
+          "operation": "context_building",
+          "attempt_id": "slow_generation-2",
+          "started_at": "2025-01-01 00:00:00.035000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_generation",
+          "operation": "llm_generation",
+          "attempt_id": "slow_generation-3",
+          "started_at": "2025-01-01 00:00:00.040000+00:00",
+          "duration_ms": 240,
+          "status": "success",
+          "model": "mock-small",
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_generation",
+          "operation": "response_validation",
+          "attempt_id": "slow_generation-4",
+          "started_at": "2025-01-01 00:00:00.280000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_generation",
+          "operation": "request",
+          "attempt_id": "slow_generation-5",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 285,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        }
+      ],
+      "slow_retrieval": [
+        {
+          "request_id": "slow_retrieval",
+          "operation": "retrieval",
+          "attempt_id": "slow_retrieval-0",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 120,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_retrieval",
+          "operation": "tool_execution",
+          "attempt_id": "slow_retrieval-1",
+          "started_at": "2025-01-01 00:00:00.120000+00:00",
+          "duration_ms": 15,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_retrieval",
+          "operation": "context_building",
+          "attempt_id": "slow_retrieval-2",
+          "started_at": "2025-01-01 00:00:00.135000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_retrieval",
+          "operation": "llm_generation",
+          "attempt_id": "slow_retrieval-3",
+          "started_at": "2025-01-01 00:00:00.140000+00:00",
+          "duration_ms": 60,
+          "status": "success",
+          "model": "mock-small",
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_retrieval",
+          "operation": "response_validation",
+          "attempt_id": "slow_retrieval-4",
+          "started_at": "2025-01-01 00:00:00.200000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "slow_retrieval",
+          "operation": "request",
+          "attempt_id": "slow_retrieval-5",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 205,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        }
+      ],
+      "parallel": [
+        {
+          "request_id": "parallel",
+          "operation": "retrieval",
+          "attempt_id": "parallel-0",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 20,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "parallel",
+          "operation": "tool_execution",
+          "attempt_id": "parallel-1",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 15,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "parallel",
+          "operation": "context_building",
+          "attempt_id": "parallel-2",
+          "started_at": "2025-01-01 00:00:00.020000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "parallel",
+          "operation": "llm_generation",
+          "attempt_id": "parallel-3",
+          "started_at": "2025-01-01 00:00:00.025000+00:00",
+          "duration_ms": 60,
+          "status": "success",
+          "model": "mock-small",
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "parallel",
+          "operation": "response_validation",
+          "attempt_id": "parallel-4",
+          "started_at": "2025-01-01 00:00:00.085000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "parallel",
+          "operation": "request",
+          "attempt_id": "parallel-5",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 90,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        }
+      ],
+      "retry": [
+        {
+          "request_id": "retry",
+          "operation": "retrieval",
+          "attempt_id": "retry-0",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 20,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "retry",
+          "operation": "tool_execution",
+          "attempt_id": "retry-1",
+          "started_at": "2025-01-01 00:00:00.020000+00:00",
+          "duration_ms": 15,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "retry",
+          "operation": "context_building",
+          "attempt_id": "retry-2",
+          "started_at": "2025-01-01 00:00:00.035000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "retry",
+          "operation": "llm_generation",
+          "attempt_id": "retry-3",
+          "started_at": "2025-01-01 00:00:00.040000+00:00",
+          "duration_ms": 30,
+          "status": "timed_out",
+          "model": "mock-small",
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "retry",
+          "operation": "backoff",
+          "attempt_id": "retry-4",
+          "started_at": "2025-01-01 00:00:00.070000+00:00",
+          "duration_ms": 20,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "retry",
+          "operation": "llm_generation",
+          "attempt_id": "retry-5",
+          "started_at": "2025-01-01 00:00:00.090000+00:00",
+          "duration_ms": 60,
+          "status": "success",
+          "model": "mock-small",
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "retry",
+          "operation": "response_validation",
+          "attempt_id": "retry-6",
+          "started_at": "2025-01-01 00:00:00.150000+00:00",
+          "duration_ms": 5,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        },
+        {
+          "request_id": "retry",
+          "operation": "request",
+          "attempt_id": "retry-7",
+          "started_at": "2025-01-01 00:00:00+00:00",
+          "duration_ms": 155,
+          "status": "success",
+          "model": null,
+          "trace_id": null,
+          "execution_mode": "synthetic"
+        }
+      ]
+    },
+    "end_to_end_ms": {
+      "normal": 105,
+      "slow_generation": 285,
+      "slow_retrieval": 205,
+      "parallel": 90,
+      "retry": 155
+    },
+    "parallel_savings_ms": 15,
+    "retry_overhead_ms": 50,
+    "streams": {
+      "chunks": {
+        "status": "success",
+        "invocation_ms": 0,
+        "first_chunk_ms": 10.0,
+        "first_content_ms": 40.0,
+        "final_content_ms": 100.0,
+        "completion_ms": 110.0,
+        "observed_ms": 110.0,
+        "generation_ms": 100.0,
+        "output_tokens": 7,
+        "avg_ms_per_output_token": 10.0,
+        "output_tokens_per_second": 100.0,
+        "inter_chunk_ms": [
+          30.0,
+          30.0,
+          30.0
+        ]
+      },
+      "tokens": {
+        "status": "success",
+        "invocation_ms": 0,
+        "first_chunk_ms": 40.0,
+        "first_content_ms": 40.0,
+        "final_content_ms": 80.0,
+        "completion_ms": 90.0,
+        "observed_ms": 90.0,
+        "generation_ms": 80.0,
+        "output_tokens": 3,
+        "avg_ms_per_output_token": 20.0,
+        "output_tokens_per_second": 50.0,
+        "inter_chunk_ms": [
+          20.0,
+          20.0
+        ],
+        "ttft_ms": 40.0,
+        "inter_token_ms": [
+          20.0,
+          20.0
+        ]
+      },
+      "interrupted": {
+        "status": "interrupted",
+        "invocation_ms": 0,
+        "first_chunk_ms": 30.0,
+        "first_content_ms": 30.0,
+        "final_content_ms": null,
+        "completion_ms": null,
+        "observed_ms": 55.0,
+        "generation_ms": null,
+        "output_tokens": null,
+        "avg_ms_per_output_token": null,
+        "output_tokens_per_second": null,
+        "inter_chunk_ms": []
+      }
+    },
+    "workload_100": {
+      "requests": {
+        "count": 100,
+        "success": 100,
+        "failed": 0,
+        "timed_out": 0,
+        "cancelled": 0,
+        "min_ms": 105,
+        "max_ms": 285,
+        "average_ms": 118.2,
+        "p50_ms": 105,
+        "p95_ms": 205,
+        "p99_ms": 285
+      },
+      "by_operation": {
+        "retrieval": {
+          "count": 100,
+          "success": 100,
+          "failed": 0,
+          "timed_out": 0,
+          "cancelled": 0,
+          "min_ms": 20,
+          "max_ms": 120,
+          "average_ms": 26.0,
+          "p50_ms": 20,
+          "p95_ms": 120,
+          "p99_ms": 120
+        },
+        "tool_execution": {
+          "count": 100,
+          "success": 100,
+          "failed": 0,
+          "timed_out": 0,
+          "cancelled": 0,
+          "min_ms": 15,
+          "max_ms": 15,
+          "average_ms": 15.0,
+          "p50_ms": 15,
+          "p95_ms": 15,
+          "p99_ms": 15
+        },
+        "context_building": {
+          "count": 100,
+          "success": 100,
+          "failed": 0,
+          "timed_out": 0,
+          "cancelled": 0,
+          "min_ms": 5,
+          "max_ms": 5,
+          "average_ms": 5.0,
+          "p50_ms": 5,
+          "p95_ms": 5,
+          "p99_ms": 5
+        },
+        "llm_generation": {
+          "count": 100,
+          "success": 100,
+          "failed": 0,
+          "timed_out": 0,
+          "cancelled": 0,
+          "min_ms": 60,
+          "max_ms": 240,
+          "average_ms": 67.2,
+          "p50_ms": 60,
+          "p95_ms": 60,
+          "p99_ms": 240
+        },
+        "response_validation": {
+          "count": 100,
+          "success": 100,
+          "failed": 0,
+          "timed_out": 0,
+          "cancelled": 0,
+          "min_ms": 5,
+          "max_ms": 5,
+          "average_ms": 5.0,
+          "p50_ms": 5,
+          "p95_ms": 5,
+          "p99_ms": 5
+        },
+        "request": {
+          "count": 100,
+          "success": 100,
+          "failed": 0,
+          "timed_out": 0,
+          "cancelled": 0,
+          "min_ms": 105,
+          "max_ms": 285,
+          "average_ms": 118.2,
+          "p50_ms": 105,
+          "p95_ms": 205,
+          "p99_ms": 285
+        }
+      },
+      "by_model": {
+        "mock-small": {
+          "count": 100,
+          "success": 100,
+          "failed": 0,
+          "timed_out": 0,
+          "cancelled": 0,
+          "min_ms": 60,
+          "max_ms": 240,
+          "average_ms": 67.2,
+          "p50_ms": 60,
+          "p95_ms": 60,
+          "p99_ms": 240
+        }
+      }
+    },
+    "budget_checks": [
+      {
+        "request_id": "normal",
+        "operation": "retrieval",
+        "attempt_id": "normal-0",
+        "limit_ms": 80,
+        "remaining_ms": 60,
+        "violated": false
+      },
+      {
+        "request_id": "normal",
+        "operation": "llm_generation",
+        "attempt_id": "normal-3",
+        "limit_ms": 150,
+        "remaining_ms": 90,
+        "violated": false
+      },
+      {
+        "request_id": "normal",
+        "operation": "request",
+        "attempt_id": "normal-5",
+        "limit_ms": 180,
+        "remaining_ms": 75,
+        "violated": false
+      },
+      {
+        "request_id": "slow_generation",
+        "operation": "retrieval",
+        "attempt_id": "slow_generation-0",
+        "limit_ms": 80,
+        "remaining_ms": 60,
+        "violated": false
+      },
+      {
+        "request_id": "slow_generation",
+        "operation": "llm_generation",
+        "attempt_id": "slow_generation-3",
+        "limit_ms": 150,
+        "remaining_ms": -90,
+        "violated": true
+      },
+      {
+        "request_id": "slow_generation",
+        "operation": "request",
+        "attempt_id": "slow_generation-5",
+        "limit_ms": 180,
+        "remaining_ms": -105,
+        "violated": true
+      },
+      {
+        "request_id": "slow_retrieval",
+        "operation": "retrieval",
+        "attempt_id": "slow_retrieval-0",
+        "limit_ms": 80,
+        "remaining_ms": -40,
+        "violated": true
+      },
+      {
+        "request_id": "slow_retrieval",
+        "operation": "llm_generation",
+        "attempt_id": "slow_retrieval-3",
+        "limit_ms": 150,
+        "remaining_ms": 90,
+        "violated": false
+      },
+      {
+        "request_id": "slow_retrieval",
+        "operation": "request",
+        "attempt_id": "slow_retrieval-5",
+        "limit_ms": 180,
+        "remaining_ms": -25,
+        "violated": true
+      },
+      {
+        "request_id": "parallel",
+        "operation": "retrieval",
+        "attempt_id": "parallel-0",
+        "limit_ms": 80,
+        "remaining_ms": 60,
+        "violated": false
+      },
+      {
+        "request_id": "parallel",
+        "operation": "llm_generation",
+        "attempt_id": "parallel-3",
+        "limit_ms": 150,
+        "remaining_ms": 90,
+        "violated": false
+      },
+      {
+        "request_id": "parallel",
+        "operation": "request",
+        "attempt_id": "parallel-5",
+        "limit_ms": 180,
+        "remaining_ms": 90,
+        "violated": false
+      },
+      {
+        "request_id": "retry",
+        "operation": "retrieval",
+        "attempt_id": "retry-0",
+        "limit_ms": 80,
+        "remaining_ms": 60,
+        "violated": false
+      },
+      {
+        "request_id": "retry",
+        "operation": "llm_generation",
+        "attempt_id": "retry-3",
+        "limit_ms": 150,
+        "remaining_ms": 120,
+        "violated": false
+      },
+      {
+        "request_id": "retry",
+        "operation": "llm_generation",
+        "attempt_id": "retry-5",
+        "limit_ms": 150,
+        "remaining_ms": 90,
+        "violated": false
+      },
+      {
+        "request_id": "retry",
+        "operation": "request",
+        "attempt_id": "retry-7",
+        "limit_ms": 180,
+        "remaining_ms": 25,
+        "violated": false
+      }
+    ],
+    "violations": [
+      {
+        "request_id": "slow_generation",
+        "operation": "llm_generation",
+        "attempt_id": "slow_generation-3",
+        "limit_ms": 150,
+        "remaining_ms": -90,
+        "violated": true
+      },
+      {
+        "request_id": "slow_generation",
+        "operation": "request",
+        "attempt_id": "slow_generation-5",
+        "limit_ms": 180,
+        "remaining_ms": -105,
+        "violated": true
+      },
+      {
+        "request_id": "slow_retrieval",
+        "operation": "retrieval",
+        "attempt_id": "slow_retrieval-0",
+        "limit_ms": 80,
+        "remaining_ms": -40,
+        "violated": true
+      },
+      {
+        "request_id": "slow_retrieval",
+        "operation": "request",
+        "attempt_id": "slow_retrieval-5",
+        "limit_ms": 180,
+        "remaining_ms": -25,
+        "violated": true
+      }
+    ]
+  }
+}

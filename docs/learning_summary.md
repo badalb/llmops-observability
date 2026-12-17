@@ -15,3 +15,7 @@ The [token exercise](../concepts/02_token_monitoring/README.md) counts six execu
 ## Phase 3 — Cost monitoring
 
 The [cost exercise](../concepts/03_cost_monitoring/README.md) prices immutable Phase 2 events using execution-time rates. Five priced attempts contribute USD 0.01060 calculated and USD 0.00260 estimated. Two unresolved attempts leave alpha's budget incomplete. Separate monetary amounts by currency and track the quality of the underlying usage evidence.
+
+## Phase 4 — Latency monitoring
+
+The [latency exercise](../concepts/04_latency_monitoring/README.md) separates a measured local mock trace from synthetic timelines. Overlap saves 15 ms and a timeout plus backoff adds 50 ms. The synthetic workload has a 105 ms median and 285 ms P99. Preserve missing stream measurements and merge histogram counts across instances before estimating percentiles.

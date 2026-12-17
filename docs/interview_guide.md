@@ -13,3 +13,7 @@ For a design interview, sketch the request tree and explain how context crosses 
 ## Phase 3 — Cost monitoring
 
 [Practice ten cost monitoring questions](../concepts/03_cost_monitoring/interview_questions.md). Walk through a cached request, replay a late event across a price change and explain how to reconcile a sampled dashboard with a durable ledger and provider invoice.
+
+## Phase 4 — Latency monitoring
+
+[Practice ten latency questions](../concepts/04_latency_monitoring/interview_questions.md). Explain why an early metadata chunk can coexist with slow visible content. Then reconstruct the critical path and design a fleet latency SLO using histogram buckets.

@@ -14,9 +14,9 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for futu
 
 ## Project structure
 
-- `concepts/` contains three runnable exercises and seven outlines.
+- `concepts/` contains four runnable exercises and six outlines.
 - `common/config.py` reads shared settings. `common/telemetry.py` creates isolated tracing providers.
-- `tests/` contains offline configuration, tracing, token and cost monitoring tests.
+- `tests/` contains offline configuration, tracing, token, cost and latency monitoring tests.
 - `docs/` contains the [interview guide](docs/interview_guide.md), [learning summary](docs/learning_summary.md) and future architecture and production notes.
 - `requirements.txt` lists dependencies. `pyproject.toml` defines project metadata and pytest settings.
 
@@ -25,7 +25,7 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for futu
 1. [LLM tracing](concepts/01_llm_tracing/README.md) — **Completed** — Follow a simulated RAG request across nested spans.
 2. [Token monitoring](concepts/02_token_monitoring/README.md) — **Completed** — Aggregate simulated usage across requests, models and tenants.
 3. [Cost monitoring](concepts/03_cost_monitoring/README.md) — **Completed** — Price usage by execution date and monitor tenant budgets.
-4. [Latency monitoring](concepts/04_latency_monitoring/README.md) — Compare time to first token with total latency.
+4. [Latency monitoring](concepts/04_latency_monitoring/README.md) — **Completed** — Measure request latency, streaming progress, tail percentiles and budget overruns.
 5. [Prompt versioning](concepts/05_prompt_versioning/README.md) — Link each response to a reproducible prompt revision.
 6. [Model benchmarking](concepts/06_model_benchmarking/README.md) — Compare models on a fixed workload.
 7. [Continuous evaluation](concepts/07_continuous_evaluation/README.md) — Score recurring samples against a rubric.
@@ -66,6 +66,14 @@ The [cost monitoring demo](concepts/03_cost_monitoring/README.md) uses fictional
 
 ```sh
 python -m concepts.03_cost_monitoring.demo
+```
+
+## Run Phase 4
+
+The [latency demo](concepts/04_latency_monitoring/README.md) separates a measured local mock request from deterministic synthetic workloads. Add `--json` for the full trace and histogram report.
+
+```sh
+python -m concepts.04_latency_monitoring.demo
 ```
 
 ## Tests
