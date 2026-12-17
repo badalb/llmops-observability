@@ -1,0 +1,282 @@
+{
+  "simulation": "All provider-reported counts are simulated. No live calls.",
+  "calls": [
+    {
+      "request_id": "r1",
+      "tenant_id": "alpha",
+      "model": "small",
+      "operation": "rewrite",
+      "attempt_id": "a1",
+      "usage": {
+        "usage_source": "provider_reported",
+        "input_tokens": 40,
+        "output_tokens": 10,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": 50
+      },
+      "execution_mode": "mock",
+      "trace_id": "c5b0e5a5e430fa78ac6b9cb8c7499a79",
+      "event_id": "a28ec127-748e-4a77-bc13-a05279ced368",
+      "timestamp": "2026-12-17 05:54:35.458610+00:00"
+    },
+    {
+      "request_id": "r1",
+      "tenant_id": "alpha",
+      "model": "large",
+      "operation": "answer",
+      "attempt_id": "a2",
+      "usage": {
+        "usage_source": "provider_reported",
+        "input_tokens": 200,
+        "output_tokens": 60,
+        "cached_input_tokens": 80,
+        "reasoning_tokens": 15,
+        "total_tokens": 260
+      },
+      "execution_mode": "mock",
+      "trace_id": "c5b0e5a5e430fa78ac6b9cb8c7499a79",
+      "event_id": "2a009e29-16fc-4f6d-97e4-43f1f7c1039c",
+      "timestamp": "2026-12-17 05:54:35.459506+00:00"
+    },
+    {
+      "request_id": "r2",
+      "tenant_id": "beta",
+      "model": "small",
+      "operation": "extract",
+      "attempt_id": "a3",
+      "usage": {
+        "usage_source": "provider_reported",
+        "input_tokens": 80,
+        "output_tokens": 10,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": 90
+      },
+      "execution_mode": "mock",
+      "trace_id": "f05128c21fc3be006de3e8ee0f3e390e",
+      "event_id": "d3760d6b-6ada-4f1a-a0d7-1d55a37d446d",
+      "timestamp": "2026-12-17 05:54:35.459554+00:00"
+    },
+    {
+      "request_id": "r2",
+      "tenant_id": "beta",
+      "model": "small",
+      "operation": "extract",
+      "attempt_id": "a4",
+      "usage": {
+        "usage_source": "provider_reported",
+        "input_tokens": 80,
+        "output_tokens": 30,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": 110
+      },
+      "execution_mode": "mock",
+      "trace_id": "f05128c21fc3be006de3e8ee0f3e390e",
+      "event_id": "cba0b192-1b22-4f17-8fc5-74e04e5be3b0",
+      "timestamp": "2026-12-17 05:54:35.459580+00:00"
+    },
+    {
+      "request_id": "r2",
+      "tenant_id": "beta",
+      "model": "large",
+      "operation": "summarize",
+      "attempt_id": "a5",
+      "usage": {
+        "usage_source": "estimated",
+        "input_tokens": 100,
+        "output_tokens": 20,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": 120
+      },
+      "execution_mode": "mock",
+      "trace_id": "f05128c21fc3be006de3e8ee0f3e390e",
+      "event_id": "0a05aedc-e300-4e17-a785-d1dc7bea24a3",
+      "timestamp": "2026-12-17 05:54:35.459600+00:00"
+    },
+    {
+      "request_id": "r3",
+      "tenant_id": "alpha",
+      "model": "large",
+      "operation": "stream",
+      "attempt_id": "a6",
+      "usage": {
+        "usage_source": "unknown",
+        "input_tokens": null,
+        "output_tokens": null,
+        "cached_input_tokens": null,
+        "reasoning_tokens": null,
+        "total_tokens": null
+      },
+      "execution_mode": "mock",
+      "trace_id": "baa38f95e8f7f0e2e44feff8206a0c3e",
+      "event_id": "5bbf2ebe-50a0-4809-9ca0-60a378f0aeec",
+      "timestamp": "2026-12-17 05:54:35.459632+00:00"
+    }
+  ],
+  "llm_spans": [
+    {
+      "status": "UNSET",
+      "gen_ai.request.model": "small",
+      "app.operation": "rewrite",
+      "app.attempt.id": "a1",
+      "app.usage.source": "provider_reported",
+      "app.estimated_input_tokens": 38,
+      "app.execution.mode": "mock",
+      "gen_ai.usage.input_tokens": 40,
+      "gen_ai.usage.output_tokens": 10
+    },
+    {
+      "status": "UNSET",
+      "gen_ai.request.model": "large",
+      "app.operation": "answer",
+      "app.attempt.id": "a2",
+      "app.usage.source": "provider_reported",
+      "app.estimated_input_tokens": 190,
+      "app.execution.mode": "mock",
+      "gen_ai.usage.input_tokens": 200,
+      "gen_ai.usage.output_tokens": 60
+    },
+    {
+      "status": "ERROR",
+      "gen_ai.request.model": "small",
+      "app.operation": "extract",
+      "app.attempt.id": "a3",
+      "app.usage.source": "provider_reported",
+      "app.estimated_input_tokens": 80,
+      "app.execution.mode": "mock",
+      "gen_ai.usage.input_tokens": 80,
+      "gen_ai.usage.output_tokens": 10
+    },
+    {
+      "status": "UNSET",
+      "gen_ai.request.model": "small",
+      "app.operation": "extract",
+      "app.attempt.id": "a4",
+      "app.usage.source": "provider_reported",
+      "app.estimated_input_tokens": 80,
+      "app.execution.mode": "mock",
+      "gen_ai.usage.input_tokens": 80,
+      "gen_ai.usage.output_tokens": 30
+    },
+    {
+      "status": "UNSET",
+      "gen_ai.request.model": "large",
+      "app.operation": "summarize",
+      "app.attempt.id": "a5",
+      "app.usage.source": "estimated",
+      "app.estimated_input_tokens": 100,
+      "app.execution.mode": "mock",
+      "gen_ai.usage.input_tokens": 100,
+      "gen_ai.usage.output_tokens": 20
+    },
+    {
+      "status": "ERROR",
+      "gen_ai.request.model": "large",
+      "app.operation": "stream",
+      "app.attempt.id": "a6",
+      "app.usage.source": "unknown",
+      "app.estimated_input_tokens": 160,
+      "app.execution.mode": "mock"
+    }
+  ],
+  "overall": {
+    "known_calls": 5,
+    "unknown_calls": 1,
+    "input_tokens": 500,
+    "output_tokens": 130,
+    "total_tokens": 630,
+    "average_tokens_per_known_call": 126.0
+  },
+  "by_request": {
+    "r1": {
+      "known_calls": 2,
+      "unknown_calls": 0,
+      "input_tokens": 240,
+      "output_tokens": 70,
+      "total_tokens": 310,
+      "average_tokens_per_known_call": 155.0
+    },
+    "r2": {
+      "known_calls": 3,
+      "unknown_calls": 0,
+      "input_tokens": 260,
+      "output_tokens": 60,
+      "total_tokens": 320,
+      "average_tokens_per_known_call": 106.66666666666667
+    },
+    "r3": {
+      "known_calls": 0,
+      "unknown_calls": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "average_tokens_per_known_call": null
+    }
+  },
+  "by_tenant": {
+    "alpha": {
+      "known_calls": 2,
+      "unknown_calls": 1,
+      "input_tokens": 240,
+      "output_tokens": 70,
+      "total_tokens": 310,
+      "average_tokens_per_known_call": 155.0
+    },
+    "beta": {
+      "known_calls": 3,
+      "unknown_calls": 0,
+      "input_tokens": 260,
+      "output_tokens": 60,
+      "total_tokens": 320,
+      "average_tokens_per_known_call": 106.66666666666667
+    }
+  },
+  "by_model": {
+    "small": {
+      "known_calls": 3,
+      "unknown_calls": 0,
+      "input_tokens": 200,
+      "output_tokens": 50,
+      "total_tokens": 250,
+      "average_tokens_per_known_call": 83.33333333333333
+    },
+    "large": {
+      "known_calls": 2,
+      "unknown_calls": 1,
+      "input_tokens": 300,
+      "output_tokens": 80,
+      "total_tokens": 380,
+      "average_tokens_per_known_call": 190.0
+    }
+  },
+  "by_source": {
+    "estimated": {
+      "known_calls": 1,
+      "unknown_calls": 0,
+      "input_tokens": 100,
+      "output_tokens": 20,
+      "total_tokens": 120,
+      "average_tokens_per_known_call": 120.0
+    },
+    "provider_reported": {
+      "known_calls": 4,
+      "unknown_calls": 0,
+      "input_tokens": 400,
+      "output_tokens": 110,
+      "total_tokens": 510,
+      "average_tokens_per_known_call": 127.5
+    },
+    "unknown": {
+      "known_calls": 0,
+      "unknown_calls": 1,
+      "input_tokens": null,
+      "output_tokens": null,
+      "total_tokens": null,
+      "average_tokens_per_known_call": null
+    }
+  },
+  "duplicate_deliveries": 1
+}

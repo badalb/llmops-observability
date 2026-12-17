@@ -14,16 +14,16 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for futu
 
 ## Project structure
 
-- `concepts/` contains one runnable exercise and nine outlines.
+- `concepts/` contains two runnable exercises and eight outlines.
 - `common/config.py` reads shared settings. `common/telemetry.py` creates isolated tracing providers.
-- `tests/` contains offline configuration and tracing tests.
+- `tests/` contains offline configuration, tracing and token monitoring tests.
 - `docs/` contains the [interview guide](docs/interview_guide.md), [learning summary](docs/learning_summary.md) and future architecture and production notes.
 - `requirements.txt` lists dependencies. `pyproject.toml` defines project metadata and pytest settings.
 
 ## Learning roadmap
 
 1. [LLM tracing](concepts/01_llm_tracing/README.md) — **Completed** — Follow a simulated RAG request across nested spans.
-2. [Token monitoring](concepts/02_token_monitoring/README.md) — Separate input and output token usage.
+2. [Token monitoring](concepts/02_token_monitoring/README.md) — **Completed** — Aggregate simulated usage across requests, models and tenants.
 3. [Cost monitoring](concepts/03_cost_monitoring/README.md) — Estimate request costs from usage and model rates.
 4. [Latency monitoring](concepts/04_latency_monitoring/README.md) — Compare time to first token with total latency.
 5. [Prompt versioning](concepts/05_prompt_versioning/README.md) — Link each response to a reproducible prompt revision.
@@ -50,6 +50,14 @@ Both scenarios always run in mock mode, regardless of environment settings.
 ```sh
 python -m concepts.01_llm_tracing.demo --scenario success
 python -m concepts.01_llm_tracing.demo --scenario failure
+```
+
+## Run Phase 2
+
+The [token monitoring demo](concepts/02_token_monitoring/README.md) uses simulated provider reports, an estimated response and an interrupted stream. It always runs offline.
+
+```sh
+python -m concepts.02_token_monitoring.demo
 ```
 
 ## Tests

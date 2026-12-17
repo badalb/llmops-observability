@@ -7,3 +7,7 @@ The [RAG exercise](../concepts/01_llm_tracing/README.md) connects four stages th
 The failure trace has four spans. Retrieval and context building finish normally. Generation owns the only exception event and both generation and the root report errors. Validation is absent because generation raised before it could start.
 
 The same instrumentation supports console inspection and isolated in-memory tests. Verify topology, attributes and event ownership independently of wall-clock speed.
+
+## Phase 2 — Token monitoring
+
+The [token exercise](../concepts/02_token_monitoring/README.md) counts six executions from seven deliveries. Five known calls total 630 tokens, including 120 estimated tokens. One interrupted call has unknown usage. Use attempt identity for retries, event identity for replay and the count of known calls for the average. Keep detailed tenant aggregation separate from low-cardinality metrics.
