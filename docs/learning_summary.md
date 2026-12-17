@@ -39,3 +39,11 @@ The [offline regression gate](../concepts/08_quality_regression/README.md) compa
 ## Phase 9 — Agent observability
 
 The [agent replay](../concepts/09_agent_observability/README.md) distinguishes 17 root tasks from 19 agent executions. Five tasks achieve their goals and four also follow compliant trajectories. A shared meter accounts for delegated work once. Separate authorization outcomes, execution attempts, progress fingerprints and terminal reasons explain why a workflow stopped.
+
+## Phase 10 — Production monitoring
+
+The [production replay](../concepts/10_production_monitoring/README.md) combines 24 synthetic windows with SLOs, event budgets, scoped tenant summaries, monitoring freshness, incident hypotheses and stateful alerting. Completion stays at 100% while task success falls to 74% in the evidence incident. A later service-wide success rate of 92% hides a 60% tenant result. The timeout incident burns the allowed completion failure rate at 5×.
+
+## Connecting the exercises
+
+Start with the experience of a single user and locate the critical operation. Attribute token usage and spend to attempts. Record which artifact executed. Check representative answers and compare equivalent populations. Inspect tool permissions and delegated work. Then review service objectives, coverage and incident evidence together. The [blueprint](enterprise_monitoring_blueprint.md) explains what must change when moving from local exercises to a shared service.

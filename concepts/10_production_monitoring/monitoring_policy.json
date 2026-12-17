@@ -1,0 +1,34 @@
+{
+  "notice": "Illustrative synthetic one-minute windows. No universal targets.",
+  "budget_usd": "0.10",
+  "slos": {
+    "completion_rate": ["min", 0.98, 10, "availability"],
+    "failure_rate": ["max", 0.02, 10, "availability"],
+    "p95_ms": ["max", 350, 10, "performance"],
+    "ttft_ms": ["max", 120, 3, "performance"],
+    "task_success": ["min", 0.90, 10, "quality"],
+    "evidence": ["min", 0.75, 2, "quality"],
+    "schema": ["min", 0.80, 2, "quality"],
+    "abstention": ["min", 0.80, 2, "quality"],
+    "agent_success": ["min", 0.75, 2, "agents"],
+    "average_cost_usd": ["max", 0.001, 10, "financial"],
+    "coverage": ["min", 0.40, 10, "completeness"],
+    "evaluation_age_s": ["max", 180, 2, "completeness"]
+  },
+  "alerts": [
+    ["availability", "completion_rate", "breach", 0, "critical", 60, 60, 10, 300],
+    ["quality", "task_success", "breach", 0, "warning", 60, 60, 10, 300],
+    ["evidence", "evidence", "breach", 0, "warning", 60, 60, 2, 300],
+    ["latency", "p95_ms", "breach", 0, "warning", 60, 60, 10, 300],
+    ["cost", "average_cost_usd", "breach", 0, "warning", 60, 60, 10, 300],
+    ["tokens", "tokens_per_request", "above", 300, "warning", 60, 60, 10, 300],
+    ["loops", "loop_rate", "above", 0.2, "warning", 60, 60, 2, 300],
+    ["tools", "tool_failure_rate", "above", 0.2, "warning", 60, 60, 2, 300],
+    ["agent_budget", "agent_exhaustion", "above", 0.2, "warning", 60, 60, 2, 300],
+    ["stale", "evaluation_age_s", "breach", 0, "warning", 0, 60, 2, 300],
+    ["missing", "telemetry", "below", 1, "warning", 0, 60, 1, 300],
+    ["spend", "utilization", "above", 1, "warning", 0, 60, 1, 300],
+    ["error_budget", "completion_rate", "exhausted", 0, "critical", 0, 60, 10, 300],
+    ["security", "security", "above", 0, "critical", 0, 60, 1, 0]
+  ]
+}
