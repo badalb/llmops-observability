@@ -1,0 +1,2533 @@
+{
+  "notice": "Simulated responses, token usage, USD pricing, latency and sampling.",
+  "history": [
+    {
+      "run_id": "16c2989c-b07c-46f2-8b99-790b939fc763",
+      "started_at": "2026-12-17T09:12:16.634985+00:00",
+      "status": "completed",
+      "config": {
+        "application_version": "baseline",
+        "config_id": "baseline",
+        "dataset_sha256": "3506456e6f9075a6185c097857517251f040d17715629075ae6f080e26353f43",
+        "dataset_version": "v1",
+        "evaluator_version": "rules-v1",
+        "execution_mode": "mock",
+        "generation": {
+          "max_output_tokens": 128,
+          "temperature": 0.0
+        },
+        "max_examples": null,
+        "model": "mock-medium",
+        "prompt_version": "1.0",
+        "retrieval_id": null,
+        "trigger": "manual"
+      },
+      "metrics": {
+        "abstention": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "attempted": 18,
+        "average_ms": 198.0,
+        "average_score": 0.8888888888888888,
+        "completion_rate": 0.9444444444444444,
+        "cost_complete": true,
+        "coverage": 0.9444444444444444,
+        "evaluated": 17,
+        "evidence": {
+          "applicable": 6,
+          "evaluated": 5,
+          "rate": 0.8
+        },
+        "execution_failures": 0,
+        "expected": 18,
+        "failed_quality": 1,
+        "known_cost_usd": "0.012732",
+        "missing_evaluations": 1,
+        "missing_responses": 1,
+        "p50_ms": 196,
+        "p95_ms": 232,
+        "p99_ms": 232,
+        "quality_pass_rate": 0.9411764705882353,
+        "schema": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "successful_tasks": 16,
+        "task_success_rate": 0.8888888888888888,
+        "total_tokens": 2495,
+        "unattempted": 0,
+        "unknown_usage": 0,
+        "unpriced": 0
+      },
+      "categories": {
+        "abstention": {
+          "abstention": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "attempted": 3,
+          "average_ms": 208.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002184",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 208,
+          "p95_ms": 232,
+          "p99_ms": 232,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 426,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "classification": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 188.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002124",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 188,
+          "p95_ms": 212,
+          "p99_ms": 212,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 411,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "evidence": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 204.0,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 0.6666666666666666,
+          "cost_complete": true,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 2,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001944",
+          "missing_evaluations": 1,
+          "missing_responses": 1,
+          "p50_ms": 204,
+          "p95_ms": 228,
+          "p99_ms": 228,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 404,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "extraction": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 192.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002172",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 192,
+          "p95_ms": 216,
+          "p99_ms": 216,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 417,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "reasoning": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 196.0,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 0.6666666666666666
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 1,
+          "known_cost_usd": "0.002160",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 196,
+          "p95_ms": 220,
+          "p99_ms": 220,
+          "quality_pass_rate": 0.6666666666666666,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 418,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "structured": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 200.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002148",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 200,
+          "p95_ms": 224,
+          "p99_ms": 224,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 419,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        }
+      }
+    },
+    {
+      "run_id": "a3a8bfb9-f673-4da5-a7fd-daab481d3b6d",
+      "started_at": "2026-12-17T09:12:16.637050+00:00",
+      "status": "completed",
+      "config": {
+        "application_version": "baseline",
+        "config_id": "baseline",
+        "dataset_sha256": "3506456e6f9075a6185c097857517251f040d17715629075ae6f080e26353f43",
+        "dataset_version": "v1",
+        "evaluator_version": "rules-v1",
+        "execution_mode": "mock",
+        "generation": {
+          "max_output_tokens": 128,
+          "temperature": 0.0
+        },
+        "max_examples": null,
+        "model": "mock-medium",
+        "prompt_version": "1.0",
+        "retrieval_id": null,
+        "trigger": "manual"
+      },
+      "metrics": {
+        "abstention": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "attempted": 18,
+        "average_ms": 198.0,
+        "average_score": 0.8888888888888888,
+        "completion_rate": 0.9444444444444444,
+        "cost_complete": true,
+        "coverage": 0.9444444444444444,
+        "evaluated": 17,
+        "evidence": {
+          "applicable": 6,
+          "evaluated": 5,
+          "rate": 0.8
+        },
+        "execution_failures": 0,
+        "expected": 18,
+        "failed_quality": 1,
+        "known_cost_usd": "0.012732",
+        "missing_evaluations": 1,
+        "missing_responses": 1,
+        "p50_ms": 196,
+        "p95_ms": 232,
+        "p99_ms": 232,
+        "quality_pass_rate": 0.9411764705882353,
+        "schema": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "successful_tasks": 16,
+        "task_success_rate": 0.8888888888888888,
+        "total_tokens": 2495,
+        "unattempted": 0,
+        "unknown_usage": 0,
+        "unpriced": 0
+      },
+      "categories": {
+        "abstention": {
+          "abstention": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "attempted": 3,
+          "average_ms": 208.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002184",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 208,
+          "p95_ms": 232,
+          "p99_ms": 232,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 426,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "classification": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 188.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002124",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 188,
+          "p95_ms": 212,
+          "p99_ms": 212,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 411,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "evidence": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 204.0,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 0.6666666666666666,
+          "cost_complete": true,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 2,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001944",
+          "missing_evaluations": 1,
+          "missing_responses": 1,
+          "p50_ms": 204,
+          "p95_ms": 228,
+          "p99_ms": 228,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 404,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "extraction": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 192.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002172",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 192,
+          "p95_ms": 216,
+          "p99_ms": 216,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 417,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "reasoning": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 196.0,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 0.6666666666666666
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 1,
+          "known_cost_usd": "0.002160",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 196,
+          "p95_ms": 220,
+          "p99_ms": 220,
+          "quality_pass_rate": 0.6666666666666666,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 418,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "structured": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 200.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002148",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 200,
+          "p95_ms": 224,
+          "p99_ms": 224,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 419,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        }
+      }
+    },
+    {
+      "run_id": "d2defd1c-a792-47d1-81ab-c207e12c13cb",
+      "started_at": "2026-12-17T09:12:16.638657+00:00",
+      "status": "completed",
+      "config": {
+        "application_version": "baseline",
+        "config_id": "prompt",
+        "dataset_sha256": "3506456e6f9075a6185c097857517251f040d17715629075ae6f080e26353f43",
+        "dataset_version": "v1",
+        "evaluator_version": "rules-v1",
+        "execution_mode": "mock",
+        "generation": {
+          "max_output_tokens": 128,
+          "temperature": 0.0
+        },
+        "max_examples": null,
+        "model": "mock-medium",
+        "prompt_version": "1.1",
+        "retrieval_id": null,
+        "trigger": "prompt_change"
+      },
+      "metrics": {
+        "abstention": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "attempted": 18,
+        "average_ms": 198.0,
+        "average_score": 0.9444444444444444,
+        "completion_rate": 0.9444444444444444,
+        "cost_complete": true,
+        "coverage": 0.9444444444444444,
+        "evaluated": 17,
+        "evidence": {
+          "applicable": 6,
+          "evaluated": 5,
+          "rate": 1.0
+        },
+        "execution_failures": 0,
+        "expected": 18,
+        "failed_quality": 0,
+        "known_cost_usd": "0.012732",
+        "missing_evaluations": 1,
+        "missing_responses": 1,
+        "p50_ms": 196,
+        "p95_ms": 232,
+        "p99_ms": 232,
+        "quality_pass_rate": 1.0,
+        "schema": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "successful_tasks": 17,
+        "task_success_rate": 0.9444444444444444,
+        "total_tokens": 2495,
+        "unattempted": 0,
+        "unknown_usage": 0,
+        "unpriced": 0
+      },
+      "categories": {
+        "abstention": {
+          "abstention": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "attempted": 3,
+          "average_ms": 208.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002184",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 208,
+          "p95_ms": 232,
+          "p99_ms": 232,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 426,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "classification": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 188.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002124",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 188,
+          "p95_ms": 212,
+          "p99_ms": 212,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 411,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "evidence": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 204.0,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 0.6666666666666666,
+          "cost_complete": true,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 2,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001944",
+          "missing_evaluations": 1,
+          "missing_responses": 1,
+          "p50_ms": 204,
+          "p95_ms": 228,
+          "p99_ms": 228,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 404,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "extraction": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 192.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002172",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 192,
+          "p95_ms": 216,
+          "p99_ms": 216,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 417,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "reasoning": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 196.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002160",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 196,
+          "p95_ms": 220,
+          "p99_ms": 220,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 418,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "structured": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 200.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002148",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 200,
+          "p95_ms": 224,
+          "p99_ms": 224,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 419,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        }
+      }
+    },
+    {
+      "run_id": "b76d19db-79f0-4e7c-99fc-0412a6a4cf87",
+      "started_at": "2026-12-17T09:12:16.640213+00:00",
+      "status": "completed",
+      "config": {
+        "application_version": "degraded",
+        "config_id": "deployment",
+        "dataset_sha256": "3506456e6f9075a6185c097857517251f040d17715629075ae6f080e26353f43",
+        "dataset_version": "v1",
+        "evaluator_version": "rules-v1",
+        "execution_mode": "mock",
+        "generation": {
+          "max_output_tokens": 128,
+          "temperature": 0.0
+        },
+        "max_examples": null,
+        "model": "mock-medium",
+        "prompt_version": "1.1",
+        "retrieval_id": null,
+        "trigger": "deployment"
+      },
+      "metrics": {
+        "abstention": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "attempted": 18,
+        "average_ms": 238.0,
+        "average_score": 0.8333333333333334,
+        "completion_rate": 0.9444444444444444,
+        "cost_complete": true,
+        "coverage": 0.9444444444444444,
+        "evaluated": 17,
+        "evidence": {
+          "applicable": 6,
+          "evaluated": 5,
+          "rate": 1.0
+        },
+        "execution_failures": 0,
+        "expected": 18,
+        "failed_quality": 2,
+        "known_cost_usd": "0.012732",
+        "missing_evaluations": 1,
+        "missing_responses": 1,
+        "p50_ms": 236,
+        "p95_ms": 272,
+        "p99_ms": 272,
+        "quality_pass_rate": 0.8823529411764706,
+        "schema": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 0.3333333333333333
+        },
+        "successful_tasks": 15,
+        "task_success_rate": 0.8333333333333334,
+        "total_tokens": 2495,
+        "unattempted": 0,
+        "unknown_usage": 0,
+        "unpriced": 0
+      },
+      "categories": {
+        "abstention": {
+          "abstention": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "attempted": 3,
+          "average_ms": 248.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002184",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 248,
+          "p95_ms": 272,
+          "p99_ms": 272,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 426,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "classification": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 228.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002124",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 228,
+          "p95_ms": 252,
+          "p99_ms": 252,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 411,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "evidence": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 244.0,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 0.6666666666666666,
+          "cost_complete": true,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 2,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001944",
+          "missing_evaluations": 1,
+          "missing_responses": 1,
+          "p50_ms": 244,
+          "p95_ms": 268,
+          "p99_ms": 268,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 404,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "extraction": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 232.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002172",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 232,
+          "p95_ms": 256,
+          "p99_ms": 256,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 417,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "reasoning": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 236.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002160",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 236,
+          "p95_ms": 260,
+          "p99_ms": 260,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 418,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "structured": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 240.0,
+          "average_score": 0.3333333333333333,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 2,
+          "known_cost_usd": "0.002148",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 240,
+          "p95_ms": 264,
+          "p99_ms": 264,
+          "quality_pass_rate": 0.3333333333333333,
+          "schema": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 0.3333333333333333
+          },
+          "successful_tasks": 1,
+          "task_success_rate": 0.3333333333333333,
+          "total_tokens": 419,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        }
+      }
+    },
+    {
+      "run_id": "4f2c2080-6a1b-40c0-ba77-321a6f1d0616",
+      "started_at": "2026-12-17T09:12:16.641822+00:00",
+      "status": "completed",
+      "config": {
+        "application_version": "outage",
+        "config_id": "outage",
+        "dataset_sha256": "3506456e6f9075a6185c097857517251f040d17715629075ae6f080e26353f43",
+        "dataset_version": "v1",
+        "evaluator_version": "rules-v1",
+        "execution_mode": "mock",
+        "generation": {
+          "max_output_tokens": 128,
+          "temperature": 0.0
+        },
+        "max_examples": null,
+        "model": "mock-medium",
+        "prompt_version": "1.1",
+        "retrieval_id": null,
+        "trigger": "scheduled"
+      },
+      "metrics": {
+        "abstention": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "attempted": 18,
+        "average_ms": 235.11111111111111,
+        "average_score": 0.8333333333333334,
+        "completion_rate": 0.8333333333333334,
+        "cost_complete": false,
+        "coverage": 0.8333333333333334,
+        "evaluated": 15,
+        "evidence": {
+          "applicable": 6,
+          "evaluated": 5,
+          "rate": 1.0
+        },
+        "execution_failures": 2,
+        "expected": 18,
+        "failed_quality": 0,
+        "known_cost_usd": "0.011372",
+        "missing_evaluations": 1,
+        "missing_responses": 1,
+        "p50_ms": 204,
+        "p95_ms": 500,
+        "p99_ms": 500,
+        "quality_pass_rate": 1.0,
+        "schema": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "successful_tasks": 15,
+        "task_success_rate": 0.8333333333333334,
+        "total_tokens": 2233,
+        "unattempted": 0,
+        "unknown_usage": 2,
+        "unpriced": 0
+      },
+      "categories": {
+        "abstention": {
+          "abstention": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "attempted": 3,
+          "average_ms": 208.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002184",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 208,
+          "p95_ms": 232,
+          "p99_ms": 232,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 426,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "classification": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 300.0,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 0.6666666666666666,
+          "cost_complete": false,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 1,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001452",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 212,
+          "p95_ms": 500,
+          "p99_ms": 500,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 281,
+          "unattempted": 0,
+          "unknown_usage": 1,
+          "unpriced": 0
+        },
+        "evidence": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 204.0,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 0.6666666666666666,
+          "cost_complete": true,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 2,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001944",
+          "missing_evaluations": 1,
+          "missing_responses": 1,
+          "p50_ms": 204,
+          "p95_ms": 228,
+          "p99_ms": 228,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 404,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "extraction": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 302.6666666666667,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 0.6666666666666666,
+          "cost_complete": false,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 1,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001484",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 216,
+          "p95_ms": 500,
+          "p99_ms": 500,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 285,
+          "unattempted": 0,
+          "unknown_usage": 1,
+          "unpriced": 0
+        },
+        "reasoning": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 196.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002160",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 196,
+          "p95_ms": 220,
+          "p99_ms": 220,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 418,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "structured": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 200.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002148",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 200,
+          "p95_ms": 224,
+          "p99_ms": 224,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 419,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        }
+      }
+    },
+    {
+      "run_id": "9f21e8f4-e39d-49c2-8513-c47bd46295a3",
+      "started_at": "2026-12-17T09:12:16.644201+00:00",
+      "status": "partial",
+      "config": {
+        "application_version": "baseline",
+        "config_id": "scheduled",
+        "dataset_sha256": "3506456e6f9075a6185c097857517251f040d17715629075ae6f080e26353f43",
+        "dataset_version": "v1",
+        "evaluator_version": "rules-v1",
+        "execution_mode": "mock",
+        "generation": {
+          "max_output_tokens": 128,
+          "temperature": 0.0
+        },
+        "max_examples": null,
+        "model": "mock-medium",
+        "prompt_version": "1.1",
+        "retrieval_id": null,
+        "trigger": "scheduled"
+      },
+      "metrics": {
+        "abstention": {
+          "applicable": 3,
+          "evaluated": 1,
+          "rate": 1.0
+        },
+        "attempted": 8,
+        "average_ms": 178.0,
+        "average_score": 1.0,
+        "completion_rate": 1.0,
+        "cost_complete": false,
+        "coverage": 0.4444444444444444,
+        "evaluated": 8,
+        "evidence": {
+          "applicable": 6,
+          "evaluated": 2,
+          "rate": 1.0
+        },
+        "execution_failures": 0,
+        "expected": 18,
+        "failed_quality": 0,
+        "known_cost_usd": "0.005584",
+        "missing_evaluations": 10,
+        "missing_responses": 0,
+        "p50_ms": 176,
+        "p95_ms": 192,
+        "p99_ms": 192,
+        "quality_pass_rate": 1.0,
+        "schema": {
+          "applicable": 3,
+          "evaluated": 1,
+          "rate": 1.0
+        },
+        "successful_tasks": 8,
+        "task_success_rate": 0.4444444444444444,
+        "total_tokens": 1076,
+        "unattempted": 10,
+        "unknown_usage": 0,
+        "unpriced": 0
+      },
+      "categories": {
+        "abstention": {
+          "abstention": {
+            "applicable": 3,
+            "evaluated": 1,
+            "rate": 1.0
+          },
+          "attempted": 1,
+          "average_ms": 184.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": false,
+          "coverage": 0.3333333333333333,
+          "evaluated": 1,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.000692",
+          "missing_evaluations": 2,
+          "missing_responses": 0,
+          "p50_ms": 184,
+          "p95_ms": 184,
+          "p99_ms": 184,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 1,
+          "task_success_rate": 0.3333333333333333,
+          "total_tokens": 135,
+          "unattempted": 2,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "classification": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 2,
+          "average_ms": 176.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": false,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001380",
+          "missing_evaluations": 1,
+          "missing_responses": 0,
+          "p50_ms": 164,
+          "p95_ms": 188,
+          "p99_ms": 188,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 267,
+          "unattempted": 1,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "evidence": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 1,
+          "average_ms": 180.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": false,
+          "coverage": 0.3333333333333333,
+          "evaluated": 1,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 1,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.000676",
+          "missing_evaluations": 2,
+          "missing_responses": 0,
+          "p50_ms": 180,
+          "p95_ms": 180,
+          "p99_ms": 180,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 1,
+          "task_success_rate": 0.3333333333333333,
+          "total_tokens": 133,
+          "unattempted": 2,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "extraction": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 2,
+          "average_ms": 180.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": false,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001412",
+          "missing_evaluations": 1,
+          "missing_responses": 0,
+          "p50_ms": 168,
+          "p95_ms": 192,
+          "p99_ms": 192,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 271,
+          "unattempted": 1,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "reasoning": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 1,
+          "average_ms": 172.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": false,
+          "coverage": 0.3333333333333333,
+          "evaluated": 1,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 1,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.000704",
+          "missing_evaluations": 2,
+          "missing_responses": 0,
+          "p50_ms": 172,
+          "p95_ms": 172,
+          "p99_ms": 172,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 1,
+          "task_success_rate": 0.3333333333333333,
+          "total_tokens": 134,
+          "unattempted": 2,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "structured": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 1,
+          "average_ms": 176.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": false,
+          "coverage": 0.3333333333333333,
+          "evaluated": 1,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.000720",
+          "missing_evaluations": 2,
+          "missing_responses": 0,
+          "p50_ms": 176,
+          "p95_ms": 176,
+          "p99_ms": 176,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 3,
+            "evaluated": 1,
+            "rate": 1.0
+          },
+          "successful_tasks": 1,
+          "task_success_rate": 0.3333333333333333,
+          "total_tokens": 136,
+          "unattempted": 2,
+          "unknown_usage": 0,
+          "unpriced": 0
+        }
+      }
+    },
+    {
+      "run_id": "ee3d1ffc-bebb-434b-9dc7-954eba92f1ab",
+      "started_at": "2026-12-17T09:12:16.645376+00:00",
+      "status": "failed",
+      "config": {
+        "application_version": "baseline",
+        "config_id": "scheduled",
+        "dataset_sha256": "3506456e6f9075a6185c097857517251f040d17715629075ae6f080e26353f43",
+        "dataset_version": "v1",
+        "evaluator_version": "rules-v1",
+        "execution_mode": "mock",
+        "generation": {
+          "max_output_tokens": 128,
+          "temperature": 0.0
+        },
+        "max_examples": null,
+        "model": "mock-medium",
+        "prompt_version": "1.1",
+        "retrieval_id": null,
+        "trigger": "scheduled"
+      },
+      "metrics": {
+        "abstention": {
+          "applicable": 3,
+          "evaluated": 0,
+          "rate": null
+        },
+        "attempted": 0,
+        "average_ms": null,
+        "average_score": null,
+        "completion_rate": null,
+        "cost_complete": false,
+        "coverage": 0.0,
+        "evaluated": 0,
+        "evidence": {
+          "applicable": 6,
+          "evaluated": 0,
+          "rate": null
+        },
+        "execution_failures": 0,
+        "expected": 18,
+        "failed_quality": 0,
+        "known_cost_usd": null,
+        "missing_evaluations": 18,
+        "missing_responses": 0,
+        "p50_ms": null,
+        "p95_ms": null,
+        "p99_ms": null,
+        "quality_pass_rate": null,
+        "schema": {
+          "applicable": 3,
+          "evaluated": 0,
+          "rate": null
+        },
+        "successful_tasks": 0,
+        "task_success_rate": 0.0,
+        "total_tokens": null,
+        "unattempted": 18,
+        "unknown_usage": 0,
+        "unpriced": 0
+      },
+      "categories": {
+        "abstention": {
+          "abstention": {
+            "applicable": 3,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 0,
+          "average_ms": null,
+          "average_score": null,
+          "completion_rate": null,
+          "cost_complete": false,
+          "coverage": 0.0,
+          "evaluated": 0,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": null,
+          "missing_evaluations": 3,
+          "missing_responses": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "quality_pass_rate": null,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 0,
+          "task_success_rate": 0.0,
+          "total_tokens": null,
+          "unattempted": 3,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "classification": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 0,
+          "average_ms": null,
+          "average_score": null,
+          "completion_rate": null,
+          "cost_complete": false,
+          "coverage": 0.0,
+          "evaluated": 0,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": null,
+          "missing_evaluations": 3,
+          "missing_responses": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "quality_pass_rate": null,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 0,
+          "task_success_rate": 0.0,
+          "total_tokens": null,
+          "unattempted": 3,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "evidence": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 0,
+          "average_ms": null,
+          "average_score": null,
+          "completion_rate": null,
+          "cost_complete": false,
+          "coverage": 0.0,
+          "evaluated": 0,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": null,
+          "missing_evaluations": 3,
+          "missing_responses": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "quality_pass_rate": null,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 0,
+          "task_success_rate": 0.0,
+          "total_tokens": null,
+          "unattempted": 3,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "extraction": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 0,
+          "average_ms": null,
+          "average_score": null,
+          "completion_rate": null,
+          "cost_complete": false,
+          "coverage": 0.0,
+          "evaluated": 0,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": null,
+          "missing_evaluations": 3,
+          "missing_responses": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "quality_pass_rate": null,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 0,
+          "task_success_rate": 0.0,
+          "total_tokens": null,
+          "unattempted": 3,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "reasoning": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 0,
+          "average_ms": null,
+          "average_score": null,
+          "completion_rate": null,
+          "cost_complete": false,
+          "coverage": 0.0,
+          "evaluated": 0,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": null,
+          "missing_evaluations": 3,
+          "missing_responses": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "quality_pass_rate": null,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 0,
+          "task_success_rate": 0.0,
+          "total_tokens": null,
+          "unattempted": 3,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "structured": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 0,
+          "average_ms": null,
+          "average_score": null,
+          "completion_rate": null,
+          "cost_complete": false,
+          "coverage": 0.0,
+          "evaluated": 0,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": null,
+          "missing_evaluations": 3,
+          "missing_responses": 0,
+          "p50_ms": null,
+          "p95_ms": null,
+          "p99_ms": null,
+          "quality_pass_rate": null,
+          "schema": {
+            "applicable": 3,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 0,
+          "task_success_rate": 0.0,
+          "total_tokens": null,
+          "unattempted": 3,
+          "unknown_usage": 0,
+          "unpriced": 0
+        }
+      }
+    },
+    {
+      "run_id": "b5bc9f10-360e-46a2-80dd-277865d0de9e",
+      "started_at": "2026-12-17T09:12:16.646133+00:00",
+      "status": "completed",
+      "config": {
+        "application_version": "baseline",
+        "config_id": "kb",
+        "dataset_sha256": "860672bfd8180c897ec7cb0460dd088a30f455be7c5df921d4ea385f1852c9aa",
+        "dataset_version": "v2",
+        "evaluator_version": "rules-v1",
+        "execution_mode": "mock",
+        "generation": {
+          "max_output_tokens": 128,
+          "temperature": 0.0
+        },
+        "max_examples": null,
+        "model": "mock-medium",
+        "prompt_version": "1.1",
+        "retrieval_id": "kb-2",
+        "trigger": "knowledge_base_update"
+      },
+      "metrics": {
+        "abstention": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "attempted": 15,
+        "average_ms": 200.0,
+        "average_score": 0.9333333333333333,
+        "completion_rate": 0.9333333333333333,
+        "cost_complete": true,
+        "coverage": 0.9333333333333333,
+        "evaluated": 14,
+        "evidence": {
+          "applicable": 6,
+          "evaluated": 5,
+          "rate": 1.0
+        },
+        "execution_failures": 0,
+        "expected": 15,
+        "failed_quality": 0,
+        "known_cost_usd": "0.010608",
+        "missing_evaluations": 1,
+        "missing_responses": 1,
+        "p50_ms": 200,
+        "p95_ms": 232,
+        "p99_ms": 232,
+        "quality_pass_rate": 1.0,
+        "schema": {
+          "applicable": 3,
+          "evaluated": 3,
+          "rate": 1.0
+        },
+        "successful_tasks": 14,
+        "task_success_rate": 0.9333333333333333,
+        "total_tokens": 2084,
+        "unattempted": 0,
+        "unknown_usage": 0,
+        "unpriced": 0
+      },
+      "categories": {
+        "abstention": {
+          "abstention": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "attempted": 3,
+          "average_ms": 208.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002184",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 208,
+          "p95_ms": 232,
+          "p99_ms": 232,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 426,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "evidence": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 204.0,
+          "average_score": 0.6666666666666666,
+          "completion_rate": 0.6666666666666666,
+          "cost_complete": true,
+          "coverage": 0.6666666666666666,
+          "evaluated": 2,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 2,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.001944",
+          "missing_evaluations": 1,
+          "missing_responses": 1,
+          "p50_ms": 204,
+          "p95_ms": 228,
+          "p99_ms": 228,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 2,
+          "task_success_rate": 0.6666666666666666,
+          "total_tokens": 404,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "extraction": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 192.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002172",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 192,
+          "p95_ms": 216,
+          "p99_ms": 216,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 417,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "reasoning": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 196.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002160",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 196,
+          "p95_ms": 220,
+          "p99_ms": 220,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 418,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        },
+        "structured": {
+          "abstention": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "attempted": 3,
+          "average_ms": 200.0,
+          "average_score": 1.0,
+          "completion_rate": 1.0,
+          "cost_complete": true,
+          "coverage": 1.0,
+          "evaluated": 3,
+          "evidence": {
+            "applicable": 0,
+            "evaluated": 0,
+            "rate": null
+          },
+          "execution_failures": 0,
+          "expected": 3,
+          "failed_quality": 0,
+          "known_cost_usd": "0.002148",
+          "missing_evaluations": 0,
+          "missing_responses": 0,
+          "p50_ms": 200,
+          "p95_ms": 224,
+          "p99_ms": 224,
+          "quality_pass_rate": 1.0,
+          "schema": {
+            "applicable": 3,
+            "evaluated": 3,
+            "rate": 1.0
+          },
+          "successful_tasks": 3,
+          "task_success_rate": 1.0,
+          "total_tokens": 419,
+          "unattempted": 0,
+          "unknown_usage": 0,
+          "unpriced": 0
+        }
+      }
+    }
+  ],
+  "comparisons": {
+    "baseline_to_repeat": {
+      "comparable": true,
+      "exclusions": [],
+      "application_changes": [],
+      "delta": {
+        "task_success_rate": 0.0,
+        "coverage": 0.0,
+        "quality_pass_rate": 0.0,
+        "known_cost_usd": "0.000000",
+        "average_ms": 0.0,
+        "p50_ms": 0,
+        "p95_ms": 0,
+        "p99_ms": 0
+      }
+    },
+    "baseline_to_prompt": {
+      "comparable": true,
+      "exclusions": [],
+      "application_changes": [
+        "prompt_version"
+      ],
+      "delta": {
+        "task_success_rate": 0.05555556,
+        "coverage": 0.0,
+        "quality_pass_rate": 0.05882353,
+        "known_cost_usd": "0.000000",
+        "average_ms": 0.0,
+        "p50_ms": 0,
+        "p95_ms": 0,
+        "p99_ms": 0
+      }
+    },
+    "prompt_to_deployment": {
+      "comparable": true,
+      "exclusions": [],
+      "application_changes": [
+        "application_version"
+      ],
+      "delta": {
+        "task_success_rate": -0.11111111,
+        "coverage": 0.0,
+        "quality_pass_rate": -0.11764706,
+        "known_cost_usd": "0.000000",
+        "average_ms": 40.0,
+        "p50_ms": 40,
+        "p95_ms": 40,
+        "p99_ms": 40
+      }
+    },
+    "prompt_to_outage": {
+      "comparable": true,
+      "exclusions": [],
+      "application_changes": [
+        "application_version"
+      ],
+      "delta": {
+        "task_success_rate": -0.11111111,
+        "coverage": -0.11111111,
+        "quality_pass_rate": 0.0,
+        "known_cost_usd": null,
+        "average_ms": 37.11111111,
+        "p50_ms": 8,
+        "p95_ms": 268,
+        "p99_ms": 268
+      }
+    },
+    "prompt_to_partial": {
+      "comparable": false,
+      "exclusions": [
+        "incomplete run"
+      ],
+      "application_changes": []
+    },
+    "prompt_to_new_dataset": {
+      "comparable": false,
+      "exclusions": [
+        "dataset_version",
+        "dataset_sha256",
+        "example_ids"
+      ],
+      "application_changes": [
+        "retrieval_id"
+      ]
+    }
+  },
+  "sampling": {
+    "total": 12000,
+    "selected": 1749,
+    "actual_pct": 14.575,
+    "by_category": {
+      "classification": {
+        "total": 2000,
+        "selected": 112,
+        "configured_pct": 5,
+        "actual_pct": 5.6
+      },
+      "extraction": {
+        "total": 2000,
+        "selected": 114,
+        "configured_pct": 5,
+        "actual_pct": 5.7
+      },
+      "reasoning": {
+        "total": 2000,
+        "selected": 326,
+        "configured_pct": 15,
+        "actual_pct": 16.3
+      },
+      "structured": {
+        "total": 2000,
+        "selected": 101,
+        "configured_pct": 5,
+        "actual_pct": 5.05
+      },
+      "evidence": {
+        "total": 2000,
+        "selected": 104,
+        "configured_pct": 5,
+        "actual_pct": 5.2
+      },
+      "abstention": {
+        "total": 2000,
+        "selected": 992,
+        "configured_pct": 50,
+        "actual_pct": 49.6
+      }
+    }
+  },
+  "span_counts": {
+    "benchmark.attempt": 113,
+    "evaluation.aggregate": 8,
+    "evaluation.execute": 8,
+    "evaluation.persist": 8,
+    "evaluation.run": 8
+  }
+}

@@ -64,15 +64,20 @@ def summarize(rows):
     }
 
 
-def run(data, adapter: Adapter, tracer, config=Config(), limits=Constraints()):
+def fingerprint(data):
+    return hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest()
+
+
+def run(data, adapter: Adapter, tracer, config=Config(), limits=Constraints(), *,
+        prompt_version="1.0", system_template="Return only a JSON object matching the requested fields."):
     cases = data["examples"][:min(config.max_examples, config.max_calls // len(config.models))]
     run_id = str(uuid4())
     mock = config.mode == "mock"
     registry = pricing.load_registry()
     rows = []
     for model in config.models:
-        prompt = prompts.Prompt("support_benchmark", "1.0", "Support JSON contract",
-                                "Return only a JSON object matching the requested fields.",
+        prompt = prompts.Prompt("support_benchmark", prompt_version, "Support JSON contract",
+                                system_template,
                                 "{task}", ("task",), model, config.generation, EPOCH)
         for case in cases:
             messages = render(prompt, {"task": case["input"]})
@@ -122,7 +127,7 @@ def run(data, adapter: Adapter, tracer, config=Config(), limits=Constraints()):
         "notice": ("Fictional models, synthetic latency and usage, illustrative USD rates."
                    if mock else "Live measured latency. OpenAI pricing unavailable."),
         "run_id": run_id, "dataset_version": data["version"],
-        "dataset_sha256": hashlib.sha256(json.dumps(data, sort_keys=True).encode()).hexdigest(),
+        "dataset_sha256": fingerprint(data),
         "config": asdict(config), "models": models, "by_category": categories,
         "constraints": asdict(limits), "selected": select(models, limits),
         "strict_p95_1ms_selection": select(models, replace(limits, max_p95_ms=1)),

@@ -25,3 +25,7 @@ For a design interview, sketch the request tree and explain how context crosses 
 ## Phase 6 — Model benchmarking
 
 [Practice ten model comparison questions](../concepts/06_model_benchmarking/interview_questions.md). Explain why a model can be Pareto-optimal yet ineligible. Recalculate cost per successful task with failed calls included and discuss how missing prices affect a recommendation.
+
+## Phase 7 — Continuous evaluation
+
+[Practice ten evaluation questions](../concepts/07_continuous_evaluation/interview_questions.md). Reconcile an outage with perfect conditional quality and low coverage. Explain why changing the dataset invalidates direct deltas and how to correct high-risk sampling bias.

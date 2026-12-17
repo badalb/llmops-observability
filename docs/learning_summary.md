@@ -27,3 +27,7 @@ The [lifecycle exercise](../concepts/05_prompt_versioning/README.md) registers t
 ## Phase 6 — Model benchmarking
 
 The [offline benchmark](../concepts/06_model_benchmarking/README.md) compares three fictional fixtures on 18 shared cases. Medium passes 16 tasks, completes 17 executions and meets all four example constraints. Every fixture is Pareto-optimal. A stricter latency requirement returns no selection. Keep missing answers in the denominator and distinguish illustrative rates from actual provider costs.
+
+## Phase 7 — Continuous evaluation
+
+The [continuous evaluation replay](../concepts/07_continuous_evaluation/README.md) stores eight run snapshots. Deployment and outage fixtures both pass 15 of 18 tasks. Schema failures explain the deployment result, while two failed executions and one missing response explain the outage. Compare compatible completed runs and retain partial observations with their original denominators.

@@ -1,8 +1,8 @@
 # LLMOps observability
 
-A Python reference for experienced engineers and architects exploring how to observe and evaluate generative AI systems. Each planned exercise stands alone and pairs architecture and implementation with tests and interview questions.
+A Python engineering reference for experienced software engineers and architects working on LLMOps. Phases 0–7 are complete. The exercises progress from shared configuration and request tracing through token, cost and latency monitoring, prompt lifecycle management, model benchmarking and continuous evaluation.
 
-**Phase 0** provides configuration, offline tests and documentation outlines. **Phase 1 is complete.** The [LLM tracing exercise](concepts/01_llm_tracing/README.md) runs locally with simulated data and no model calls.
+All seven exercises run offline by default. Phase 6 alone offers optional live calls. Phase 7 reuses its mock benchmark to track quality, coverage and operational metrics over time. Phases 8–10 remain outlines.
 
 ## Learning objectives
 
@@ -14,9 +14,9 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for opti
 
 ## Project structure
 
-- `concepts/` contains six runnable exercises and four outlines.
+- `concepts/` contains seven runnable exercises and three outlines.
 - `common/config.py` reads shared settings. `common/telemetry.py` creates isolated tracing providers.
-- `tests/` contains offline configuration, tracing, token, cost, latency, prompt lifecycle and benchmarking tests.
+- `tests/` contains offline configuration, tracing, token, cost, latency, prompt lifecycle, benchmarking and continuous evaluation tests.
 - `docs/` contains the [interview guide](docs/interview_guide.md), [learning summary](docs/learning_summary.md) and future architecture and production notes.
 - `requirements.txt` lists dependencies. `pyproject.toml` defines project metadata and pytest settings.
 
@@ -28,7 +28,7 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for opti
 4. [Latency monitoring](concepts/04_latency_monitoring/README.md) — **Completed** — Measure request latency, streaming progress, tail percentiles and budget overruns.
 5. [Prompt versioning](concepts/05_prompt_versioning/README.md) — **Completed** — Register immutable revisions, route a canary and roll back production.
 6. [Model benchmarking](concepts/06_model_benchmarking/README.md) — **Completed** — Compare three fictional models on a common golden dataset.
-7. [Continuous evaluation](concepts/07_continuous_evaluation/README.md) — Score recurring samples against a rubric.
+7. [Continuous evaluation](concepts/07_continuous_evaluation/README.md) — **Completed** — Replay versioned evaluations and analyze coverage, quality and cost history.
 8. [Quality regression](concepts/08_quality_regression/README.md) — Detect changes against a quality baseline.
 9. [Agent observability](concepts/09_agent_observability/README.md) — Trace tool calls, retries and agent decisions.
 10. [Production monitoring](concepts/10_production_monitoring/README.md) — Choose service indicators and actionable alerts.
@@ -90,6 +90,14 @@ The [model benchmark](concepts/06_model_benchmarking/README.md) defaults to offl
 
 ```sh
 python -m concepts.06_model_benchmarking.demo
+```
+
+## Run Phase 7
+
+The [continuous evaluation replay](concepts/07_continuous_evaluation/README.md) creates eight immutable run files in `.evaluation_runs/`. Use `--store PATH` for another location or `--json` for a structured report.
+
+```sh
+python -m concepts.07_continuous_evaluation.demo
 ```
 
 ## Tests
