@@ -31,3 +31,7 @@ The [offline benchmark](../concepts/06_model_benchmarking/README.md) compares th
 ## Phase 7 — Continuous evaluation
 
 The [continuous evaluation replay](../concepts/07_continuous_evaluation/README.md) stores eight run snapshots. Deployment and outage fixtures both pass 15 of 18 tasks. Schema failures explain the deployment result, while two failed executions and one missing response explain the outage. Compare compatible completed runs and retain partial observations with their original denominators.
+
+## Phase 8 — Quality regression detection
+
+The [offline regression gate](../concepts/08_quality_regression/README.md) compares candidates with an explicitly approved Phase 7 run. Fixing t15 and breaking t04 leaves success at 16/18 while structured output falls to 2/3. A critical threshold blocks the candidate. Missing evidence and incompatible methods prevent eligibility. Approval of a replacement reference is a separate operation.

@@ -1,0 +1,21 @@
+{
+  "version": "illustrative-v1",
+  "minimum_evaluated": 12,
+  "minimum_category_evaluated": 3,
+  "partial_run": "INCONCLUSIVE",
+  "missing_metric": "INCONCLUSIVE",
+  "rules": {
+    "task_success_rate": {"threshold": 0.85, "severity": "block"},
+    "max_drop_pp": {"threshold": 5, "severity": "block"},
+    "coverage": {"threshold": 0.90, "severity": "block"},
+    "completion_rate": {"threshold": 0.90, "severity": "block"},
+    "evidence": {"threshold": 0.80, "severity": "block"},
+    "abstention": {"threshold": 1, "severity": "block"},
+    "max_cost_increase_pct": {"threshold": 25, "severity": "block"},
+    "max_p95_increase_pct": {"threshold": 25, "severity": "block"},
+    "p95_warning_pct": {"threshold": 10, "severity": "warning"}
+  },
+  "critical_categories": {
+    "structured": {"threshold": 1, "severity": "block"}
+  }
+}

@@ -127,7 +127,10 @@ def summarize(cases, rows):
     }
 
 
-def execute(config: Config, store, tracer, *, stop_after=None, clock=lambda: datetime.now(UTC)):
+def execute(config: Config, store, tracer, *, stop_after=None, clock=lambda: datetime.now(UTC),
+            fixture_class=FixtureAdapter):
+    if not issubclass(fixture_class, FixtureAdapter):
+        raise ValueError("Expected a mock evaluation fixture")
     data = dataset(config.dataset_version)
     if config.dataset_sha256 != runner.fingerprint(data):
         raise ValueError("Dataset fingerprint mismatch")
@@ -149,7 +152,7 @@ def execute(config: Config, store, tracer, *, stop_after=None, clock=lambda: dat
             if count:
                 plan = runner.Config((config.model,), count, count, generation=config.generation)
                 system = SYSTEM + (" Include all supporting evidence IDs." if config.prompt_version == "1.1" else "")
-                report = runner.run(data, FixtureAdapter(config), tracer, plan,
+                report = runner.run(data, fixture_class(config), tracer, plan,
                                     prompt_version=config.prompt_version, system_template=system)
                 rows = report["attempts"]
         with tracer.start_as_current_span("evaluation.aggregate"):
@@ -171,6 +174,9 @@ def execute(config: Config, store, tracer, *, stop_after=None, clock=lambda: dat
             examples.extend(dict(example_id=c["id"], status="unattempted", evaluation=None)
                             for c in cases[len(rows):])
             run = dict(run_id=run_id, started_at=started.isoformat(), completed_at=clock().isoformat(),
+                       methodology={"scoring": "binary-v1", "metrics": "phase7-v1",
+                                    "latency_source": "synthetic", "latency_unit": "ms",
+                                    "currency": "USD", "rate_unit": "fraction"},
                        config=asdict(config), example_ids=[c["id"] for c in cases], status=status,
                        metrics=metrics, categories=categories, examples=examples)
         with tracer.start_as_current_span("evaluation.persist"):

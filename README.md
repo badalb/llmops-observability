@@ -1,8 +1,8 @@
 # LLMOps observability
 
-A Python engineering reference for experienced software engineers and architects working on LLMOps. Phases 0–7 are complete. The exercises progress from shared configuration and request tracing through token, cost and latency monitoring, prompt lifecycle management, model benchmarking and continuous evaluation.
+A Python engineering reference for experienced software engineers and architects working on LLMOps. Phases 0–8 are complete. The exercises progress from shared configuration and request tracing through token, cost and latency monitoring, prompt lifecycle management, model benchmarking, continuous evaluation and quality regression detection.
 
-All seven exercises run offline by default. Phase 6 alone offers optional live calls. Phase 7 reuses its mock benchmark to track quality, coverage and operational metrics over time. Phases 8–10 remain outlines.
+All eight exercises run offline by default. Phase 6 alone offers optional live calls. Phase 7 reuses its mock benchmark to track quality, coverage and operational metrics over time. Phase 8 compares stored evaluations against explicitly approved baselines and emits CI exit codes. Phases 9 and 10 remain outlines.
 
 ## Learning objectives
 
@@ -14,9 +14,9 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for opti
 
 ## Project structure
 
-- `concepts/` contains seven runnable exercises and three outlines.
+- `concepts/` contains eight runnable exercises and two outlines.
 - `common/config.py` reads shared settings. `common/telemetry.py` creates isolated tracing providers.
-- `tests/` contains offline configuration, tracing, token, cost, latency, prompt lifecycle, benchmarking and continuous evaluation tests.
+- `tests/` contains offline configuration, tracing, token, cost, latency, prompt lifecycle, benchmarking, continuous evaluation and regression gate tests.
 - `docs/` contains the [interview guide](docs/interview_guide.md), [learning summary](docs/learning_summary.md) and future architecture and production notes.
 - `requirements.txt` lists dependencies. `pyproject.toml` defines project metadata and pytest settings.
 
@@ -29,7 +29,7 @@ Python 3.12, OpenTelemetry API and SDK for telemetry, OpenAI Python SDK for opti
 5. [Prompt versioning](concepts/05_prompt_versioning/README.md) — **Completed** — Register immutable revisions, route a canary and roll back production.
 6. [Model benchmarking](concepts/06_model_benchmarking/README.md) — **Completed** — Compare three fictional models on a common golden dataset.
 7. [Continuous evaluation](concepts/07_continuous_evaluation/README.md) — **Completed** — Replay versioned evaluations and analyze coverage, quality and cost history.
-8. [Quality regression](concepts/08_quality_regression/README.md) — Detect changes against a quality baseline.
+8. [Quality regression](concepts/08_quality_regression/README.md) — **Completed** — Compare paired outcomes and apply configurable quality and operational gates.
 9. [Agent observability](concepts/09_agent_observability/README.md) — Trace tool calls, retries and agent decisions.
 10. [Production monitoring](concepts/10_production_monitoring/README.md) — Choose service indicators and actionable alerts.
 
@@ -98,6 +98,15 @@ The [continuous evaluation replay](concepts/07_continuous_evaluation/README.md) 
 
 ```sh
 python -m concepts.07_continuous_evaluation.demo
+```
+
+## Run Phase 8
+
+The [regression demo](concepts/08_quality_regression/README.md) uses an isolated mock history in `.evaluation_runs/phase8/`. The separate CLI reads stored runs and returns 0 for PASS, 1 for FAIL or 2 for INCONCLUSIVE and invalid inputs.
+
+```sh
+python -m concepts.08_quality_regression.demo
+python -m concepts.08_quality_regression.cli --help
 ```
 
 ## Tests
